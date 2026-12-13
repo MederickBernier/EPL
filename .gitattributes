@@ -1,0 +1,29 @@
+# Normalize text files
+* text=auto eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# Structured configuration
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+
+# Scripts
+*.sh text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+
+# Windows batch files
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary artifacts
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary

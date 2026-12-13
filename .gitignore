@@ -1,0 +1,36 @@
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE-local configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated distribution artifacts
+/dist/
+/build/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Python development artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local evaluation artifacts
+/evaluations/local/
