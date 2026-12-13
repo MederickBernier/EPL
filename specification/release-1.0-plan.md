@@ -70,6 +70,87 @@ Initial boundary comparisons:
 
 Do not preserve the catalog count at the expense of useful boundaries.
 
+### Boundary Review Results
+
+Status: Initial source review complete; recommendations are not host-selection
+test results. No skill has been renamed, merged, retired, or qualified by this
+review. The inventory remains 102 drafts until consolidation is implemented.
+
+Selection should follow the requested engineering outcome, not the author's
+identity. Supporting analysis may overlap without requiring automatic invocation
+of another skill. A general review may report a security defect it encounters;
+that does not establish comprehensive security-review coverage.
+
+| Comparison | Source-based conclusion | Selection boundary and output |
+|---|---|---|
+| impact-analysis / change-impact-assessment | Retain; make selection wording explicit during refinement | First traces what can be affected and why, producing causal impact paths. Second assesses whether evidence, transition needs, and blockers support a bounded change decision, producing a recommendation without authorization. |
+| integration-testing / integration-testing-design | Retain | First implements and executes tests, reporting actual outcomes. Second designs boundaries, environments, cases, and evidence strategy; a plan is not a test run. |
+| code-review / ai-generated-code-review | Recommend consolidating the latter into code-review | Their defect, API, contract, maintainability, and test checks apply regardless of authorship. Preserve useful generated-artifact checks as conditional guidance rather than a second broad review entry point. |
+| secure-code-review / ai-security-review | Recommend consolidating the latter into secure-code-review | Both trace attacker influence, controls, reachability, and consequences. Generated shortcuts are examples of weaknesses, not a separate security method. Product AI execution/tool boundaries remain applicable specialist guidance when actually present. |
+| test-coverage-analysis / ai-test-quality-review | Retain distinct responsibilities; revisit authorship-limited naming | Coverage assesses which behaviors have evidence and where gaps remain. Test-quality review examines oracle independence, path execution, assertions, isolation, and defect sensitivity. Weak tests deserve review regardless of author; no rename is implemented here. |
+| technical-investigation / specialized investigation skills | Retain with question-driven selection | Broad investigation establishes unknown structure or behavior. Root-cause analysis explains why an observed failure occurred; failure-analysis traces propagation and recovery; hypothesis-testing discriminates explanations. Choose the requested deliverable, without automatic chaining. |
+| operational-readiness-review / release-readiness-review | Retain | Operational review assesses the ability to operate under stated conditions, including an already deployed system. Release review binds acceptance evidence to a particular candidate artifact. Neither grants release authority. |
+
+An additional overlap surfaced during review:
+
+| Comparison | Source-based conclusion | Preserved value |
+|---|---|---|
+| impact-analysis / ai-change-impact-review | Recommend consolidating the latter into impact-analysis | Preserve comparison of requested, claimed, and actual scope; weakened verification; and omitted collateral edits. These checks apply to human-produced changes too. |
+
+Keep ai-output-verification and ai-requirements-validation in the current scope:
+their immediate questions are whether reported results are supported and whether
+the delivered solution satisfies the original request. Neither is a replacement
+for code review. Their broader naming and remaining overlaps should be tested
+through real use rather than resolved by speculative renaming.
+
+### Selection Cases for Later Evaluation
+
+These are expected selection outcomes for review, not executed evaluations.
+
+| Request | Intended primary responsibility |
+|---|---|
+| What callers and data paths can this signature change affect? | impact-analysis |
+| Does the available evidence support proceeding with this change? | change-impact-assessment |
+| Design checks for our service-to-broker workflow. | integration-testing-design |
+| Implement and run the broker interaction checks. | integration-testing |
+| Review this generated implementation for defects. | code-review after proposed consolidation |
+| Can this generated endpoint expose another tenant's data? | secure-code-review after proposed consolidation |
+| We have high line coverage; which required behaviors remain unverified? | test-coverage-analysis |
+| These tests mock the operation they claim to verify; are their assertions useful? | test-quality responsibility, currently ai-test-quality-review |
+| Establish how this unfamiliar application loads plugins. | technical-investigation |
+| Explain why the observed startup failed. | root-cause-analysis |
+| What committed and what needs recovery after this timeout? | failure-analysis |
+| Which experiment distinguishes stale configuration from a code defect? | hypothesis-testing |
+| Can we support and recover this deployed service? | operational-readiness-review |
+| Is artifact version X ready against its release acceptance criteria? | release-readiness-review |
+| The assistant claims all checks passed; what actually ran? | ai-output-verification |
+| The code passes tests, but did it implement the user's requested behavior? | ai-requirements-validation |
+
+Combined requests may require several responsibilities within the authorized
+task. A primary selection is not an exclusivity rule and does not automatically
+authorize tool execution or invocation of another skill.
+
+### Consolidation Preparation
+
+For each of the three recommended consolidations:
+
+1. Preserve unique useful checks in the surviving skill, directly or through a
+   justified conditional reference. Do not add an empty reference solely to split
+   a short method.
+2. Revise trigger descriptions and selection guidance; update the affected skill
+   version and relevant evaluation ideas.
+3. Record the old name and replacement explicitly. Preserve source history and
+   do not silently delete an identity or leave an active duplicate with misleading
+   status. Decide the transitional representation before changing directories.
+4. Update catalog, preparation inventory, counts, and status together. Three
+   implemented consolidations would yield 99 active skills with three historical
+   names; that is a forecast, not the current inventory.
+5. Check package independence, preserved constraints, link integrity, and the
+   selection cases above. Behavioral and host-selection validation remain open.
+
+Do not promote the remaining skills to stable or claim that the whole catalog
+has been audited based on this limited boundary review.
+
 ## Work Sequence
 
 Milestone labels describe work stages, not published versions or tags.
@@ -126,9 +207,11 @@ Do not invent a passing score to retroactively qualify current drafts.
 
 ## Current Next Step
 
-Maturity-based source artifact presence is reconciled by ADR-0014. Next review
-the overlapping skill pairs and decide which boundaries are independently useful.
-Then use the selected package and evaluation pilots to determine whether full
-metadata and evidence records need simplification. Do not generate stubs or
-bulk-restructure skills before that evidence exists. Foundation acceptance and
-the overall 0.2 milestone remain incomplete.
+Maturity-based source artifact presence is reconciled by ADR-0014. The initial
+boundary review identifies five useful responsibility distinctions and three
+recommended consolidations, including the additional AI impact-review overlap.
+Next implement or explicitly disposition these recommendations with preserved
+history and consistent catalog updates. Then use package and evaluation pilots
+to test loading and determine metadata/evidence proportionality. Do not generate
+stubs or bulk-restructure skills before that evidence exists. Foundation
+acceptance and the overall 0.2 milestone remain incomplete.

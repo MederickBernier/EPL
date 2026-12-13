@@ -25,6 +25,11 @@ authentication-review.
 
 Packaging applicability is reconciled by [ADR-0014](decisions/ADR-0014-maturity-based-source-packaging.md): reduced draft/experimental sources and full candidate/stable sources. Metadata proportionality, usable evaluation records, boundary review, and foundation acceptance remain open.
 
+The initial boundary review is recorded in the release plan: five responsibility
+distinctions are retained and three AI-authorship variants are recommended for
+consolidation. Implementation and host-selection validation remain pending;
+the inventory is still 102 drafts. This review does not complete milestone 0.2.
+
 - [ ] 0.2 - Reconcile requirements, project status, and skill boundaries.
 - [ ] 0.3 - Pilot language-agnostic cores and conditional references.
 - [ ] 0.4 - Establish and exercise meaningful evaluation cases.

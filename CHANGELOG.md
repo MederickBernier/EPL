@@ -6,6 +6,9 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Reviewed the planned skill-boundary comparisons and the additional AI change-impact overlap.
+- Recorded selection guidance, five retained distinctions, and three pending consolidation recommendations; no skill files, names, counts, or qualifications changed.
+
 - Reconciled source-artifact requirements through ADR-0014 and document version 0.2.0 of the skill contract, metadata, evaluation, and distribution specifications.
 - Allowed explicit reduced-profile draft/experimental packages while retaining full metadata and evaluation specifications for candidate/stable source packages.
 - Preserved qualification evidence, operational constraints, and schema version 0.1.0; no skill contents or qualifications changed.

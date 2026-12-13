@@ -188,6 +188,29 @@ Core methods are intended to be language-agnostic where the responsibility permi
 | 101 | [ai-test-quality-review](skills/ai-test-quality-review/SKILL.md) | Evaluate the usefulness and correctness of AI-generated tests. |
 | 102 | [ai-change-impact-review](skills/ai-change-impact-review/SKILL.md) | Assess consequences and regressions introduced by AI-generated changes. |
 
+## Choosing Between Overlapping Skills
+
+Choose by the requested outcome:
+
+| Need | Skill |
+|---|---|
+| Trace affected components and causal consequences | impact-analysis |
+| Assess evidence and conditions for a change decision | change-impact-assessment |
+| Design an integration verification strategy | integration-testing-design |
+| Implement and execute integration tests | integration-testing |
+| Identify behavior and code coverage gaps | test-coverage-analysis |
+| Evaluate test oracles, assertions, and isolation | ai-test-quality-review; current title is narrower than the useful responsibility |
+| Discover unfamiliar structure or behavior | technical-investigation |
+| Assess ongoing operational capability | operational-readiness-review |
+| Assess a specific release candidate | release-readiness-review |
+
+The [initial boundary review](specification/release-1.0-plan.md#boundary-review-results)
+recommends consolidating ai-generated-code-review into code-review,
+ai-security-review into secure-code-review, and ai-change-impact-review into
+impact-analysis. These are pending recommendations: all 102 draft entries above
+still exist. AI authorship alone does not change the underlying engineering
+contract. No automatic skill chaining is required.
+
 ## Maintaining This Catalog
 
 Update this file when a skill is added, renamed, retired, or materially changes responsibility. Keep descriptions aligned with the linked SKILL.md. Identifiers are catalog references, not execution order or maturity rankings. Categories group related responsibilities; intentional overlaps should be evaluated through use.
