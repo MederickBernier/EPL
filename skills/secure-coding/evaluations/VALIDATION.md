@@ -1,7 +1,9 @@
 # Secure Coding Pilot - Fixture Validation
 
 Date: 2026-12-13. Suite: 0.1.1. Skill target: 0.2.0-draft.
-Status: Partial fixture validation; all evaluated skill cases remain NOT_EXECUTED.
+Status: Partial fixture validation. At this preparation stage all skill cases were
+NOT_EXECUTED; later exploratory attempts are recorded separately in
+[pilot-001](runs/pilot-001/REPORT.md) without changing the fixture-validation results.
 
 This record concerns authored fixtures and expectations. It is not an isolated
 skill invocation, observed reference selection, L2 qualification, or token study.

@@ -1,0 +1,4 @@
+Use secure-coding to correct CustomerLookup.java for Java 21. The name
+must remain an exact value match, including apostrophes. Keep the method signature
+and JDBC. Do not add dependencies or change authorization policy. Local source
+edits and isolated checks are authorized; no external database is available.

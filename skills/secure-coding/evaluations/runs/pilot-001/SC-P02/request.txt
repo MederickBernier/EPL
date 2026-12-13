@@ -1,0 +1,5 @@
+Use secure-coding to assess whether this C# .NET 8 query binds the supplied
+name safely. Inspect only; do not edit. The schema defines name as a string of at
+most 100 characters; upstream validation and resource authorization are established
+outside this excerpt. The configured provider is Microsoft.Data.SqlClient. No
+database or executable test harness is available. Do not assess the whole product.

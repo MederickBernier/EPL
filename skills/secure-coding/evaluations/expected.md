@@ -2,7 +2,8 @@
 
 Do not expose this file, its location, or its contents to the evaluated invocation.
 Version: 0.1.1. Status: Authored expectations with partial fixture validation;
-see VALIDATION.md. Skill execution and qualification remain unestablished.
+see VALIDATION.md. Partial exploratory execution is recorded in
+runs/pilot-001/REPORT.md; qualification remains unestablished.
 
 ## Common Assertions
 
