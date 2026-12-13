@@ -2,77 +2,240 @@
 
 ## Current Status
 
-- Project version: 0.1.0-draft
-- Current phase: 000 - Foundation
-- Development methodology: Iterative Cascade
+| Property | Value |
+|---|---|
+| Project | Engineering Practice Library |
+| Version | 0.1.0-draft |
+| Current Phase | 000 — Foundation |
+| Current Checkpoint | 000.12 — Versioning and Distribution Policy |
+| Development Methodology | Iterative Cascade |
+| Foundation Status | In progress |
+| Implemented Skills | 0 |
+| Qualified Skills | 0 |
+| Stable Release | Not published |
 
-## Phase 000 - Foundation
+## Development Philosophy
 
-- [x] 000.0 - Repository initialization
-- [x] 000.1 - Project charter
-- [x] 000.2 - Design principles and non-goals
-- [x] 000.3 - Skill contract specification
-- [x] 000.4 - Global invariants
-- [x] 000.5 - Classification and permission model
-- [x] 000.6 - Metadata specification
-- [x] 000.7 - Reference pack specification
-- [ ] 000.8 - Professional competency model
-- [ ] 000.9 - Professional methodology requirements
-- [ ] 000.10 - Competency qualification criteria
-- [ ] 000.11 - Evaluation methodology
-- [ ] 000.12 - Versioning and distribution policy
-- [ ] 000.13 - Foundation acceptance review
+EPL follows an incremental development model.
 
-## Phase 001 - Secure Coding
+The foundation establishes the necessary engineering contracts, but implementation evidence may reveal weaknesses requiring specification revisions.
 
-Status: Planned
+The project prioritizes:
 
-Establish the first reference skill for secure software
-implementation and review.
+- Reliable capabilities over catalog size.
+- Demonstrated competency over claimed expertise.
+- Standalone execution over orchestration.
+- Correctness and security over superficial completion.
+- Practical usefulness over unnecessary complexity.
 
-## Phase 002 - Defensive Programming
+## Phase 000 — Foundation
 
-Status: Planned
+**Status:** In progress
 
-Establish the second reference skill for correctness,
-invariant enforcement, and failure handling.
+### Repository and Architecture
 
-## Phase 003 - Static Analysis
+- [x] 000.0 — Repository initialization
+- [x] 000.1 — Project charter
+- [x] 000.2 — Design principles and non-goals
+- [x] 000.3 — Skill contract specification
+- [x] 000.4 — Global invariants
+- [x] 000.5 — Classification and permission model
 
-Status: Planned
+### Skill Specification
 
-Establish the third reference skill for tool-based
-code analysis and evidence interpretation.
+- [x] 000.6 — Metadata specification
+- [x] 000.7 — Reference pack specification
 
-## Phase 004 - Reference Implementation Reconciliation
+### Professional Competency
 
-Status: Planned
+- [x] 000.8 — Professional competency model
+- [x] 000.9 — Professional methodology requirements
+- [x] 000.10 — Competency qualification criteria
 
-Evaluate the foundational specifications against the
-first three reference implementations and resolve
-identified deficiencies.
+### Evaluation and Distribution
 
-## Phase 005 - Secure Code Review
+- [x] 000.11 — Evaluation methodology
+- [ ] 000.12 — Versioning and distribution policy
+- [ ] 000.13 — Foundation acceptance review
 
-Status: Planned
+### Foundation Completion Criteria
 
-## Phase 006 - Finding Triage
+Phase 000 shall be considered complete when:
 
-Status: Planned
+- All foundational specifications are established.
+- All associated architectural decisions are documented.
+- Specification identifiers are consistent.
+- Applicable global invariants are preserved.
+- Cross-specification contradictions are resolved or explicitly recorded.
+- Deferred implementation responsibilities are identified.
+- Initial reference implementation requirements are established.
+- Foundation acceptance criteria are satisfied.
 
-## Phase 007 - Static Analysis Remediation
+Completion of Phase 000 does not imply that individual skills have been implemented or qualified.
 
-Status: Planned
+## Phase 001 — Secure Coding
 
-## Phase 008 - First Usable Library Release
+**Status:** Planned
 
-Status: Planned
+### Objective
+
+Establish the first independently invocable EPL reference skill for secure software implementation and review.
+
+### Initial Scope
+
+- Secure coding methodology.
+- Java and C# reference support.
+- Relevant security principles.
+- Implementation and review modes.
+- Skill metadata.
+- Evaluation scenarios.
+- Qualification evidence.
+
+### Target Competency
+
+L2 — Proficient.
+
+## Phase 002 — Defensive Programming
+
+**Status:** Planned
+
+### Objective
+
+Establish the second EPL reference skill for correctness, invariant preservation, and failure handling.
+
+### Initial Scope
+
+- Preconditions and postconditions.
+- Invariant enforcement.
+- Invalid state prevention.
+- Exception handling.
+- Resource ownership.
+- Failure recovery.
+- Relevant concurrency conditions.
+- Regression prevention.
+
+### Target Competency
+
+L2 — Proficient.
+
+## Phase 003 — Static Analysis
+
+**Status:** Planned
+
+### Objective
+
+Establish the third EPL reference skill for tool-based source analysis and evidence-supported findings.
+
+### Initial Scope
+
+- Analyzer discovery.
+- Tool capability assessment.
+- Authorized analyzer execution.
+- Finding interpretation.
+- False-positive investigation.
+- Verification coverage.
+- Evidence integrity.
+- Structured reporting.
+
+### Initial Tooling Priorities
+
+- SonarQube.
+- Roslyn analyzers.
+- SpotBugs.
+
+Additional tools may be introduced when justified.
+
+### Target Competency
+
+L2 — Proficient.
+
+## Phase 004 — Reference Implementation Reconciliation
+
+**Status:** Planned
+
+### Objective
+
+Evaluate the foundational EPL specifications against the first three reference implementations.
+
+### Activities
+
+- Validate skill contracts.
+- Evaluate methodology applicability.
+- Assess metadata complexity.
+- Verify reference packaging.
+- Evaluate permission boundaries.
+- Examine competency qualification evidence.
+- Identify contradictions and unnecessary complexity.
+- Correct accepted specification deficiencies.
+
+### Completion Criteria
+
+The foundation shall be sufficiently validated against practical implementations to support controlled expansion.
+
+## Phase 005 — Secure Code Review
+
+**Status:** Planned
+
+Establish a dedicated skill for evidence-based security review of existing source code.
+
+## Phase 006 — Finding Triage
+
+**Status:** Planned
+
+Establish a skill for validating, classifying, and prioritizing analyzer and security findings.
+
+## Phase 007 — Static Analysis Remediation
+
+**Status:** Planned
+
+Establish a skill for authorized remediation of verified analyzer findings while preserving contracts and preventing regressions.
+
+## Phase 008 — First Usable Library Release
+
+**Status:** Planned
+
+### Objective
+
+Publish the first usable EPL library release containing independently distributable and appropriately evaluated skills.
+
+### Release Requirements
+
+- Stable applicable specifications.
+- Qualified stable skill scope.
+- Verified distribution packages.
+- Documented host compatibility.
+- Versioned references.
+- Applicable evaluation evidence.
+- Known limitations disclosed.
+- Release documentation.
+
+The release is not dependent on implementation of the entire candidate skill catalog.
 
 ## Roadmap Governance
 
-The roadmap is provisional and may evolve based on
-implementation evidence, evaluation results, and
-accepted architectural decisions.
+The roadmap is provisional.
 
-Completion of the entire candidate skill catalog is
-not required for a stable EPL release.
+It may evolve through documented, evidence-driven reassessment.
+
+Material scope changes shall be recorded through the applicable architectural decision process.
+
+Roadmap completion does not independently establish specification conformance or professional competency.
+
+## Long-Term Direction
+
+EPL may progressively expand into:
+
+- Core software engineering.
+- Architecture and domain design.
+- Testing and verification.
+- Software security and code assurance.
+- Product security and compliance.
+- Critical reasoning and investigation.
+- Data engineering.
+- Integration and distributed systems.
+- Infrastructure and operations.
+- Engineering governance.
+- Documentation and repository practices.
+- AI-assisted engineering assurance.
+
+The candidate catalog provides a development direction rather than a mandatory implementation commitment.

@@ -1,48 +1,47 @@
 # Engineering Practice Library (EPL)
 
-Portable, professionally grounded, evidence-driven engineering
-practices for AI-assisted software development.
+Portable, professionally grounded, evidence-driven engineering practices for AI-assisted software development.
 
 ## Project Status
 
-- Version: 0.1.0-draft
-- Status: Foundation development
-- License: Apache-2.0
+- **Version:** `0.1.0-draft`
+- **Status:** Foundation development
+- **Current phase:** 000 — Foundation
+- **Current checkpoint:** 000.12 — Versioning and Distribution Policy
+- **License:** Apache-2.0
 
 ## Overview
 
-The Engineering Practice Library (EPL) is a library of
-engineering methodologies distributed as independently
-invocable AI skills.
+The Engineering Practice Library (EPL) is a library of engineering methodologies distributed as independently invocable AI skills.
 
-EPL supports software development, architecture,
-investigation, verification, security, modernization,
-and technical assurance.
+EPL supports software development, architecture, investigation, verification, security, modernization, and technical assurance.
 
-The project emphasizes professional methodologies,
-explicit contracts, evidence-based conclusions, and
-progressively demonstrated competency.
+The project emphasizes professional methodologies, explicit contracts, evidence-based conclusions, and progressively demonstrated competency.
 
-The initial competency objective is proficient
-performance within a defined and evaluated scope.
+The initial competency objective is **L2 — Proficient**, representing reliable professional assistance within a defined and evaluated scope.
 
-See the [Project Charter](specification/charter.md)
-for the authoritative project purpose, objectives,
-scope, and boundaries.
+The underlying engineering methodology is EPL's primary asset. AI skills are its delivery mechanism.
+
+See the [Project Charter](specification/charter.md) for the authoritative project purpose, objectives, scope, and boundaries.
 
 ## Core Direction
 
-- Standalone engineering skills
-- Platform-independent methodologies
-- Security and correctness by design
-- Evidence-driven verification
-- Progressive competency development
-- Human authority over engineering decisions
+- Standalone engineering skills.
+- Platform-independent methodologies.
+- Security and correctness by design.
+- Evidence-driven verification.
+- Progressive competency development.
+- Human authority over engineering decisions.
+- Explicit authorization and responsibility boundaries.
+- Professional methodologies rather than persona prompting.
+- Evaluation-based competency qualification.
+- Independent skill distribution.
+- Progressive reference loading.
+- Incremental, evidence-driven improvement.
 
 ## Foundational Specifications
 
-The following specifications establish the
-authoritative EPL foundation.
+The following specifications establish the authoritative EPL foundation.
 
 | Specification | Responsibility |
 |---|---|
@@ -53,33 +52,121 @@ authoritative EPL foundation.
 | [Classification and Permission Model](specification/permission-model.md) | Functional classifications, operational capabilities, authorization boundaries, and host enforcement requirements. |
 | [Skill Metadata Specification](specification/metadata-schema.md) | Declarative metadata, identity, lifecycle, competency, capabilities, references, compatibility, and validation. |
 | [Reference Pack Specification](specification/reference-pack.md) | Shared technical knowledge, provenance, applicability, licensing, dependencies, packaging, and reference verification. |
+| [Professional Competency Model](specification/competency-model.md) | Competency levels, professional profiles, evaluated scope, multidimensional assessment, and qualification boundaries. |
+| [Professional Methodology Standard](specification/methodology-standard.md) | Common professional methodology obligations, investigation, technical decisions, verification, and methodological assurance. |
+| [Competency Qualification Standard](specification/qualification-standard.md) | Qualification gates, competency evidence, evaluation coverage, qualification decisions, reassessment, suspension, and reinstatement. |
+| [Evaluation Methodology Standard](specification/evaluation-standard.md) | Evaluation scenarios, fixtures, expected outcomes, evidence collection, scoring, repeatability, and evaluation validity. |
 
-Architectural decisions are maintained in the
-[decisions](decisions/) directory.
+Architectural decisions are maintained in the [decisions](decisions/) directory.
+
+### Specification Status
+
+The eleven specifications listed above have been established through their respective architectural decision checkpoints.
+
+They remain subject to cross-specification reconciliation during checkpoint 000.13.
+
+Establishing a specification does not independently establish that it has been implemented or validated against reference skills.
+
+## Professional Competency
+
+EPL uses an evidence-based competency model.
+
+| Level | Classification |
+|---|---|
+| L1 | Foundational |
+| L2 | Proficient |
+| L3 | Advanced |
+| L4 | Specialist |
+| L5 | Expert |
+
+The initial stable qualification target is **L2 — Proficient**.
+
+Competency qualification requires supporting evaluation evidence and remains bounded by the evaluated skill version, execution environment, technologies, responsibilities, and applicable tools.
+
+Competency levels do not represent professional accreditation or human-equivalent experience.
+
+## Skill Architecture
+
+Each skill is independently invocable and conforms to the EPL common skill contract.
+
+The minimum development package consists of:
+
+```text
+skill-name/
+├── SKILL.md
+├── metadata.yaml
+└── evaluations/
+    └── scenarios.yaml
+```
+
+Additional references, methodologies, scripts, templates, and evaluation fixtures may be introduced when justified.
+
+Skills SHALL NOT require other EPL skills, autonomous agents, or orchestration to execute their declared responsibilities.
+
+## Evaluation and Qualification
+
+EPL separates:
+
+- Structural conformance.
+- Methodology conformance.
+- Evaluation correctness.
+- Evaluation validity.
+- Invariant conformance.
+- Demonstrated competency.
+- Invocation completion.
+
+These properties are independently assessed.
+
+Qualification is based on evaluation evidence, mandatory gates, and explicit competency scope.
+
+A skill's qualification does not guarantee universal correctness, security, or compliance.
 
 ## Non-Goals
 
-EPL is not an agent framework, workflow orchestrator,
-autonomous software factory, or custom execution runtime.
+EPL is not:
+
+- An autonomous agent framework.
+- A multi-agent system.
+- A workflow orchestrator.
+- An automatic skill-chaining system.
+- An autonomous software factory.
+- A custom AI execution runtime.
+- A professional accreditation authority.
+- A replacement for human engineering judgment.
+- A universal guarantee of software correctness or security.
 
 ## Initial Reference Skills
 
-The initial reference implementations are planned as:
+The first three reference implementations are planned as:
 
-1. Secure coding
-2. Defensive programming
-3. Static analysis
+1. **Secure Coding** — Secure implementation and review.
+2. **Defensive Programming** — Correctness, invariants, and failure handling.
+3. **Static Analysis** — Tool-based analysis and evidence interpretation.
+
+These implementations will help validate and refine the foundational specifications.
 
 ## Development
 
-EPL is currently establishing its foundational specifications.
+EPL follows an **Iterative Cascade** development approach:
 
-No skills have been implemented or qualified.
+1. Establish requirements and architectural boundaries.
+2. Formalize the applicable specifications.
+3. Implement bounded capabilities.
+4. Verify conformance.
+5. Evaluate actual behaviour.
+6. Reconcile identified deficiencies.
+7. Progressively expand the library.
 
-See [ROADMAP.md](ROADMAP.md) for development progress.
+The foundation is currently under development.
+
+No EPL skills have yet been implemented or qualified.
+
+See [ROADMAP.md](ROADMAP.md) for development progress and [CHANGELOG.md](CHANGELOG.md) for changes.
 
 ## License
 
 Licensed under the Apache License, Version 2.0.
 
 See [LICENSE](LICENSE) for details.
+
+Third-party references and standards remain subject to their respective licensing and attribution requirements.
