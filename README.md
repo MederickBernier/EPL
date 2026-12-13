@@ -50,6 +50,7 @@ authoritative EPL foundation.
 | [Design Principles and Non-Goals](specification/design-principles.md) | Skill design philosophy, evidence handling, and interpretation of project non-goals. |
 | [Common Skill Contract](specification/skill-contract.md) | Mandatory skill structure, execution contracts, evidence, deliverables, verification, and completion semantics. |
 | [Global Invariants](specification/invariants.md) | Non-negotiable structural, execution, authorization, evidence, security, verification, competency, and governance properties. |
+| [Classification and Permission Model](specification/permission-model.md) | Functional classifications, operational capabilities, authorization boundaries, and host enforcement requirements. |
 
 Architectural decisions are maintained in the
 [decisions](decisions/) directory.

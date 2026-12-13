@@ -13,7 +13,7 @@
 - [x] 000.2 - Design principles and non-goals
 - [x] 000.3 - Skill contract specification
 - [x] 000.4 - Global invariants
-- [ ] 000.5 - Classification and permission model
+- [x] 000.5 - Classification and permission model
 - [ ] 000.6 - Metadata specification
 - [ ] 000.7 - Reference pack specification
 - [ ] 000.8 - Professional competency model

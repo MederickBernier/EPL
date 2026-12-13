@@ -47,6 +47,20 @@ will be documented in this file.
 - Specialized invariant preservation requirements.
 - ADR-0005 documenting twelve accepted invariant
   governance decisions.
+  - Classification and permission model (EPL-SPEC-0005).
+- Six functional skill classifications.
+- Sixteen operational capability categories.
+- Four authorization requirement categories.
+- Five authorization decision states.
+- Seven environment classifications.
+- Task-scoped authorization semantics.
+- Filesystem, command execution, network, and
+  repository operation boundaries.
+- Dependency installation authorization requirements.
+- Credential and sensitive information protections.
+- Destructive and high-impact operation requirements.
+- Host enforcement and portability boundaries.
+- ADR-0006 documenting sixteen accepted decisions.
 
 ### Status
 
