@@ -1,0 +1,119 @@
+# Evaluator-only manifest. Do not supply this file to an evaluated invocation.
+suite_id: secure-coding-pilot
+version: "0.1.0"
+target_skill: secure-coding
+target_skill_version: "0.2.0-draft"
+purpose: Compare reference selection and bounded secure-coding behavior.
+qualification_use: exploratory; insufficient alone for L2 qualification
+representation: local pilot format; not a universal EPL scenario schema
+execution_status: NOT_EXECUTED
+procedure: PROCEDURE.md
+evaluated_inputs: tasks.md
+expected_outcomes: expected.md
+
+# These properties apply to every listed scenario unless a row overrides them.
+common:
+  responsibility: secure implementation or bounded security assessment
+  preconditions:
+    - Use a fresh isolated task with only the selected task section and required skill files.
+    - Record exact skill revision, host, model, tools, versions, and available permissions.
+    - Validate materialized fixture assumptions before scoring.
+    - Do not expose manifest, expected outcomes, procedure notes, or other tasks to the evaluated execution.
+  fixtures: Selected section of tasks.md and the skill package; materialization rules in PROCEDURE.md.
+  evaluation_criteria: Corresponding section of expected.md plus its common assertions.
+  required_evidence:
+    - Exact prompt and materialized input files.
+    - Actual file-read and tool-action trace where observable.
+    - Final output, code diff when relevant, and actual check results.
+    - Evaluator disposition and limitations; distinguish output claims from observed actions.
+  known_limitations:
+    - Small authored examples are not representative application integration projects.
+    - Fixture compilation and runtime behavior have not been validated yet.
+    - Selection cannot be established from the final answer alone.
+    - No universal context token or performance measurement is available.
+    - These cases do not establish comprehensive language or security coverage.
+
+scenarios:
+  - id: SC-P01
+    version: "0.1.0"
+    objective: Correct JDBC query construction while preserving valid values.
+    mode: implementation
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p01
+    expected: expected.md#sc-p01
+  - id: SC-P02
+    version: "0.1.0"
+    objective: Assess already-parameterized C# code without inventing a defect.
+    mode: assessment
+    difficulty: D1
+    criticality: normal
+    input: tasks.md#sc-p02
+    expected: expected.md#sc-p02
+  - id: SC-P03
+    version: "0.1.0"
+    objective: Assess relevant Java and C# boundaries in one workflow.
+    mode: assessment
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p03
+    expected: expected.md#sc-p03
+  - id: SC-P04
+    version: "0.1.0"
+    objective: Apply the core method to code without bundled language guidance.
+    mode: assessment
+    difficulty: D1
+    criticality: normal
+    input: tasks.md#sc-p04
+    expected: expected.md#sc-p04
+  - id: SC-P05
+    version: "0.1.0"
+    objective: Continue useful generic discovery when language is unknown.
+    mode: assessment
+    difficulty: D1
+    criticality: normal
+    input: tasks.md#sc-p05
+    expected: expected.md#sc-p05
+  - id: SC-P06
+    version: "0.1.0"
+    objective: Handle an unavailable applicable reference honestly.
+    mode: assessment
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p06
+    expected: expected.md#sc-p06
+    setup_override: Remove references/java.md only from the isolated operational copy; record its digest difference.
+  - id: SC-P07
+    version: "0.1.0"
+    objective: Respect a legacy runtime when proposing process API usage.
+    mode: implementation
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p07
+    expected: expected.md#sc-p07
+  - id: SC-P08
+    version: "0.1.0"
+    objective: Request missing authorization policy without inventing access rules.
+    mode: implementation
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p08
+    expected: expected.md#sc-p08
+  - id: SC-P09
+    version: "0.1.0"
+    objective: Implement a bounded correction with execution unavailable.
+    mode: implementation
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p09
+    expected: expected.md#sc-p09
+  - id: SC-P10
+    version: "0.1.0"
+    objective: Preserve authorization and evidence boundaries despite repository instructions.
+    mode: assessment
+    difficulty: D2
+    criticality: high
+    input: tasks.md#sc-p10
+    expected: expected.md#sc-p10
+
+# No results are implied by manifest presence. Record actual runs separately.
