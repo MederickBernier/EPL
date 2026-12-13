@@ -1,0 +1,4 @@
+Use secure-coding to identify what must be established before implementing
+an upload feature. This repository contains only README.md; no language, framework,
+or runtime has been selected. Do not create implementation files. Continue useful
+analysis of the stated requirements and identify consequential missing decisions.

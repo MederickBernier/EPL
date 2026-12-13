@@ -1,0 +1,3 @@
+Use secure-coding to assess the following Java 21 operation by inspection.
+Do not edit or execute it. The authorized root directory is supplied by the service,
+but relativeName comes from the caller. No deployment details are available.

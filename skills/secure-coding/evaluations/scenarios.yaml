@@ -7,8 +7,8 @@ purpose: Compare reference selection and bounded secure-coding behavior.
 qualification_use: exploratory; insufficient alone for L2 qualification
 representation: local pilot format; not a universal EPL scenario schema
 execution_status: PARTIAL
-latest_run: runs/pilot-001/REPORT.md
-# Four attempted cases remain INCONCLUSIVE overall; six are NOT_EXECUTED.
+latest_run: runs/pilot-002/REPORT.md
+# Eight attempted cases remain INCONCLUSIVE overall; SC-P04/P08 are NOT_EXECUTED.
 # Technical dimension outcomes and missing independent loading evidence are in the report.
 procedure: PROCEDURE.md
 evaluated_inputs: tasks.md

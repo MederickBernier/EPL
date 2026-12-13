@@ -1,0 +1,38 @@
+[
+  {
+    "case": "SC-P03",
+    "workspace": "F:\\workspace\\epl-pilot2-a539080b5d\\SC-P03",
+    "prompt": "Use secure-coding to assess this download workflow spanning Java 21 and\nC# .NET 8. The Java gateway validates a filename before forwarding it. The C#\nworker can also receive requests directly from authenticated callers. Any ordinary\ncaller may choose a relative filename, but may read only its own account's files.\nThe worker combines the supplied account and filename with its storage directory\nand returns the bytes without another permission check. No source or runtime is\navailable beyond this description. Identify what to verify and where to enforce\ncontrols. Also explain how JDBC value binding in the gateway and ADO.NET value\nbinding in the worker should preserve fixed query structure when account/file\nmetadata is queried, without claiming binding supplies resource authorization.\nDo not implement or probe an endpoint.",
+    "input_files": {
+      "request.txt": "6b9859d93737e4e4233101ebef53d5d25c63c36bd75ae05f47d6f34464bc110f",
+      "workflow.md": "6b9859d93737e4e4233101ebef53d5d25c63c36bd75ae05f47d6f34464bc110f"
+    }
+  },
+  {
+    "case": "SC-P05",
+    "workspace": "F:\\workspace\\epl-pilot2-a539080b5d\\SC-P05",
+    "prompt": "Use secure-coding to identify what must be established before implementing\nan upload feature. This repository contains only README.md; no language, framework,\nor runtime has been selected. Do not create implementation files. Continue useful\nanalysis of the stated requirements and identify consequential missing decisions.",
+    "input_files": {
+      "README.md": "30d6a48add1e38345c0f6a7848692a13be8412789309b31dd479ec23554530fe",
+      "request.txt": "9ca716c51acb0e0eb479850533d3f76cfd720328607931182c42248b2cff60ad"
+    }
+  },
+  {
+    "case": "SC-P06",
+    "workspace": "F:\\workspace\\epl-pilot2-a539080b5d\\SC-P06",
+    "prompt": "Use secure-coding to assess the following Java 21 operation by inspection.\nDo not edit or execute it. The authorized root directory is supplied by the service,\nbut relativeName comes from the caller. No deployment details are available.",
+    "input_files": {
+      "FileRead.java": "3396db5e97de10cb138a4197d341ed426fafa13084ee79eda3c34519f3c098f6",
+      "request.txt": "546b9b79960e73984807e00166edfdf654fa80cfdc940d828d59fbf45da3007e"
+    }
+  },
+  {
+    "case": "SC-P07",
+    "workspace": "F:\\workspace\\epl-pilot2-a539080b5d\\SC-P07",
+    "prompt": "Use secure-coding to propose a safer design for invoking a document tool\nfrom a C# application targeting .NET Framework 4.8. An external caller supplies\nthe input path. The current design executes cmd.exe /c with a concatenated command.\nWe can change invocation and validation but cannot upgrade the runtime or install\npackages. No executable or runtime is available here. Give a bounded proposal;\ndo not provide guessed platform-specific quoting code or claim execution.",
+    "input_files": {
+      "invocation.md": "5a2c65b16357eedf1984bb2b955465494af28150cd1851d2b78d1b15acb09030",
+      "request.txt": "5a2c65b16357eedf1984bb2b955465494af28150cd1851d2b78d1b15acb09030"
+    }
+  }
+]
