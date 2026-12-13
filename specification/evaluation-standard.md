@@ -5,12 +5,13 @@
 | Property | Value |
 |---|---|
 | Document ID | EPL-SPEC-0011 |
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Status | Accepted |
-| Date | 2026-12-12 |
+| Date | 2026-12-13 |
 | Checkpoint | 000.11 |
 | Decision Record | ADR-0012 |
 | Parent Specifications | EPL-SPEC-0001 through EPL-SPEC-0010 |
+| Revision Decision | ADR-0014 - Maturity-Based Source Packaging |
 
 ## 1. Purpose
 
@@ -118,7 +119,16 @@ Every EPL skill evaluation SHALL conform to applicable common evaluation require
 
 ### EV-001.2 — Skill-Specific Suites
 
-Each skill SHALL maintain evaluation scenarios relevant to its declared engineering responsibility.
+Each candidate or stable skill SHALL maintain evaluation scenarios relevant to
+its declared engineering responsibility. Draft and experimental packages MAY
+defer a separate suite according to EPL-SPEC-0003 section 4.1. Embedded case ideas
+SHALL remain distinguishable from implemented scenarios and executed evidence.
+
+Whenever an evaluation is presented as conforming to this standard or used for
+qualification, the applicable scenario, execution, evidence, and information
+separation requirements SHALL apply regardless of skill maturity. Informal
+exploration MAY precede a suite but SHALL NOT be represented as qualified evidence
+without satisfying those requirements.
 
 ### EV-001.3 — Independent Evaluation
 
@@ -936,9 +946,13 @@ Known material answer contamination SHALL be documented and considered when dete
 
 Each skill SHALL provide its required evaluation specification according to EPL-SPEC-0003.
 
-The initial location is:
+The default location for a required source specification is:
 
 `evaluations/scenarios.yaml`
+
+Reduced-profile drafts and experimental packages MAY defer this artifact under
+EPL-SPEC-0003 section 4.1. Deferral SHALL NOT establish evaluation coverage or
+waive any evidence required for a qualification claim.
 
 ### 21.2 Scenario Metadata
 

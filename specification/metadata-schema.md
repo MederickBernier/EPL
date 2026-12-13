@@ -5,12 +5,13 @@
 | Property | Value |
 |---|---|
 | Document ID | EPL-SPEC-0006 |
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Status | Accepted |
-| Date | 2026-12-12 |
+| Date | 2026-12-13 |
 | Checkpoint | 000.6 |
 | Decision Record | ADR-0007 |
 | Parent Specifications | EPL-SPEC-0001 through EPL-SPEC-0005 |
+| Revision Decision | ADR-0014 - Maturity-Based Source Packaging |
 
 ## 1. Purpose
 
@@ -57,6 +58,27 @@ contracts, global invariants, or authorization requirements.
 
 Where metadata contradicts an applicable normative
 requirement, the metadata SHALL be considered nonconforming.
+
+### 2.1 Maturity Applicability
+
+The requirement to provide metadata.yaml follows EPL-SPEC-0003 section 4.1.
+Candidate and stable source packages require the full metadata document. Draft
+and experimental packages may omit it and use the reduced declarations in
+SKILL.md instead. Such frontmatter is host discovery metadata, not a conforming
+instance of the full EPL schema.
+
+Within this specification, requirements for every skill to declare metadata
+groups apply when the full metadata profile is required or voluntarily supplied.
+They do not independently require a separate file in the reduced source profile.
+Truthful identity, lifecycle, competency, compatibility, and authorization claims
+remain required regardless of the representation used.
+
+Every metadata.yaml that is supplied shall satisfy its declared schema; reduced
+package status shall not excuse invalid or misleading full metadata. A host
+shall not be assumed to load metadata.yaml as operational instructions.
+
+This revision changes document applicability, not the 0.1.0 full metadata schema
+or its field semantics. Existing schema-version declarations remain unchanged.
 
 ## 3. Fundamental Metadata Model
 
@@ -1112,8 +1134,9 @@ This example does not establish:
 The referenced methodology sections must exist
 in the corresponding operational instructions.
 
-A real skill package must also provide its
-evaluation specification.
+A candidate or stable source package must also provide its evaluation
+specification. Reduced-profile draft and experimental packages may defer it
+under EPL-SPEC-0003 section 4.1.
 
 ### 20.2 Capability Interpretation
 

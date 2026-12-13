@@ -5,12 +5,13 @@
 | Property | Value |
 |---|---|
 | Document ID | EPL-SPEC-0003 |
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Status | Accepted |
-| Date | 2026-12-12 |
+| Date | 2026-12-13 |
 | Checkpoint | 000.3 |
 | Decision Record | ADR-0004 |
 | Parent Specifications | EPL-SPEC-0001, EPL-SPEC-0002 |
+| Revision Decision | ADR-0014 - Maturity-Based Source Packaging |
 
 ## 1. Purpose
 
@@ -76,7 +77,34 @@ underlying AI host and authorized supporting tools.
 
 ### 4.1 Minimum Source Package
 
-Every EPL skill source package shall contain:
+Source package requirements shall distinguish development maturity.
+
+#### 4.1.1 Draft and Experimental Profile
+
+A skill explicitly identified as draft or experimental may use:
+
+    skill-name/
+        SKILL.md
+
+SKILL.md shall contain YAML frontmatter with a nonempty name and description.
+The name shall match the package directory and use lowercase kebab-case.
+The body shall identify version, unqualified development status, objective,
+responsibility boundaries, inputs, methodology, outputs, verification and
+completion behavior, and essential authorization and evidence constraints.
+These properties may be expressed concisely without prescribed heading names.
+
+Any required operational resources shall also be present or explicitly declared
+according to the distribution model. The single-file minimum does not permit
+omitting a reference that the operational instructions require.
+
+Separate metadata.yaml and evaluations/scenarios.yaml are optional in this
+profile. Embedded evaluation ideas may describe planned cases but shall not be
+presented as executed evaluation or qualification evidence.
+
+#### 4.1.2 Candidate and Stable Profile
+
+A source package entering candidate status for qualification or declaring stable
+status shall contain:
 
     skill-name/
     |-- SKILL.md
@@ -84,7 +112,7 @@ Every EPL skill source package shall contain:
     `-- evaluations/
         `-- scenarios.yaml
 
-The required artifacts have the following
+For the candidate and stable profile, the required artifacts have the following
 responsibilities.
 
 | Artifact | Responsibility |
@@ -98,6 +126,32 @@ the EPL metadata specification.
 
 The exact evaluation scenario schema shall be
 established by the EPL evaluation specification.
+
+#### 4.1.3 Applicability and Conformance Claims
+
+The reduced profile changes artifact-presence requirements, not authorization,
+confidentiality, independent execution, truthful verification, or competency
+boundaries. Applicable operational requirements elsewhere in this contract remain
+in force. Full conformance shall not be inferred merely from a valid package.
+
+For drafts and experimental skills, the unique kebab-case name may serve as the
+provisional identity under SC-001.1. A permanent identifier shall be assigned and
+recorded before candidate qualification, without reusing retired identities.
+Catalog row numbers shall not silently become permanent EPL identifiers.
+
+Reduced-profile conformance shall be reported explicitly as draft/experimental
+package conformance. Candidate/stable source conformance requires the full
+applicable contract and supporting specifications. Missing metadata does not
+establish conformance to the full metadata schema.
+
+Full metadata voluntarily provided in a reduced-profile package shall satisfy its
+declared schema. Actual evaluation and qualification claims shall satisfy the
+evaluation and qualification specifications regardless of package maturity.
+
+Deprecated and retired source artifacts shall preserve traceability to their
+prior profile and qualification history; relabeling does not erase obligations
+attached to historical stable claims. Operational distributions may omit
+development-only artifacts only under section 4.3 and the distribution policy.
 
 ### 4.2 Supporting Artifacts
 
@@ -1018,8 +1072,9 @@ supporting evidence.
 
 ### SC-018.1 - Evaluation Specification
 
-Each skill source package shall contain
-an evaluation specification.
+Each candidate or stable skill source package shall contain an evaluation
+specification. Draft and experimental packages may defer the separate artifact
+under section 4.1, but shall not claim qualification without the required evidence.
 
 ### SC-018.2 - Evaluation Scope
 
@@ -1146,7 +1201,10 @@ A conforming EPL skill shall:
 - Define its execution and responsibility boundaries.
 - Establish its output and verification contracts.
 - Declare its competency target.
-- Include an evaluation specification.
+- Include an evaluation specification when required by its maturity profile.
+
+Conformance claims shall identify the assessed maturity profile. Satisfying the
+reduced package profile alone shall not be represented as full contract conformance.
 
 Structural conformance shall remain distinct
 from demonstrated execution competency.

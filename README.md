@@ -66,7 +66,7 @@ Architectural decisions are maintained in the [decisions](decisions/) directory.
 
 The twelve specifications listed above have been established through their respective architectural decision checkpoints.
 
-They remain subject to cross-specification reconciliation during checkpoint 000.13. Packaging requirements have not yet been aligned with the single-file experimental drafts; full conformance is not claimed.
+They remain subject to cross-specification reconciliation during checkpoint 000.13. [ADR-0014](decisions/ADR-0014-maturity-based-source-packaging.md) establishes maturity-based source packaging; full contract conformance and foundation acceptance are not claimed.
 
 Establishing a specification does not independently establish that it has been implemented or validated against reference skills.
 
@@ -98,7 +98,7 @@ The current experimental package contains one entry point:
 skill-name/SKILL.md
 ```
 
-Add references and evaluation artifacts when justified. Existing specifications require additional source artifacts; draft/stable applicability and stable packaging remain open reconciliation work in the [1.0 Release Plan](specification/release-1.0-plan.md).
+Add required operational references when needed. Draft and experimental source packages may use the reduced profile; candidate and stable source packages require metadata.yaml and evaluations/scenarios.yaml. Structural profile conformance is distinct from full contract conformance and qualification. See the [1.0 Release Plan](specification/release-1.0-plan.md) for remaining work.
 
 Skills must not require other EPL skills, agents, or orchestration to perform their declared responsibilities.
 

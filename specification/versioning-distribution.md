@@ -5,12 +5,13 @@
 | Property | Value |
 |---|---|
 | Document ID | EPL-SPEC-0012 |
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Status | Accepted |
-| Date | 2026-12-12 |
+| Date | 2026-12-13 |
 | Checkpoint | 000.12 |
 | Decision Record | ADR-0013 |
 | Parent Specifications | EPL-SPEC-0001 through EPL-SPEC-0011 |
+| Revision Decision | ADR-0014 - Maturity-Based Source Packaging |
 
 ## 1. Purpose
 
@@ -388,17 +389,24 @@ The canonical operational skill entry point SHALL be `SKILL.md`.
 
 ### VD-006.2 — Declarative Metadata
 
-EPL-specific skill metadata SHALL remain in `metadata.yaml`.
+Full EPL-specific skill metadata, when required or voluntarily supplied, SHALL
+remain in `metadata.yaml`. Reduced-profile draft and experimental declarations
+MAY remain in SKILL.md under EPL-SPEC-0003 section 4.1.
 
 ### VD-006.3 — Source Package Requirements
 
 The canonical source package SHALL satisfy EPL-SPEC-0003.
 
-Its minimum artifacts are:
+For candidate and stable source packages its minimum artifacts are:
 
 - `SKILL.md`.
 - `metadata.yaml`.
 - `evaluations/scenarios.yaml`.
+
+Draft and experimental source packages MAY use the reduced profile in
+EPL-SPEC-0003 section 4.1: SKILL.md plus required operational resources.
+Candidate status in this rule means actual lifecycle promotion for qualification,
+not inclusion on a planning list of possible stable candidates.
 
 ### VD-006.4 — Operational Package
 
@@ -412,7 +420,8 @@ The operational entry point SHOULD use common native host conventions where comp
 
 Host-required `SKILL.md` frontmatter MAY contain applicable discovery and presentation declarations.
 
-Such declarations SHALL remain consistent with EPL metadata.
+Such declarations SHALL remain consistent with EPL metadata when supplied and
+with applicable reduced-profile declarations when a separate file is not required.
 
 ### VD-006.7 — No Competing Methodologies
 
@@ -909,7 +918,7 @@ secure-coding/
 
 Only applicable artifacts SHALL be required.
 
-The minimum source package remains:
+The candidate and stable minimum source package remains:
 
 ```text
 skill-name/
@@ -918,6 +927,10 @@ skill-name/
 └── evaluations/
     └── scenarios.yaml
 ```
+
+Draft and experimental source packages MAY contain only SKILL.md when no other
+operational resources are required, according to EPL-SPEC-0003 section 4.1.
+The extended illustration above does not make optional directories mandatory.
 
 Source packages SHALL remain independently maintainable.
 

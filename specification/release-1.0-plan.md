@@ -26,7 +26,7 @@ failed criteria. Library and individual skill versions remain distinct.
 
 | Property | Experimental draft | Stable candidate and release |
 |---|---|---|
-| Package | Current SKILL.md-only prototype convention | Reconciled source and distribution requirements satisfied |
+| Package | Reduced profile under skill contract section 4.1 | Full metadata, evaluation specification, and required operational resources |
 | Method | Bounded procedure, constraints, outputs, completion | Refined through evaluation and actual use |
 | References | Introduced only when useful | All required operational resources included and verified |
 | Technology | Applicability and limitations stated | Generic applicability, available guidance, and evaluated scope separated |
@@ -34,9 +34,9 @@ failed criteria. Library and individual skill versions remain distinct.
 | Competency | Target only | Evidence-backed L2 qualification in an explicit evaluated scope |
 | Host support | Not established | Actual discovery, invocation, loading, and permission checks |
 
-The single-file convention follows the user's current development direction.
-It does not establish conformance to all foundation specifications. This plan
-records that mismatch and does not silently override normative requirements.
+The single-file profile is established by
+[ADR-0014](../decisions/ADR-0014-maturity-based-source-packaging.md). It does not
+establish conformance to all foundation specifications or qualify existing drafts.
 Authorization, confidentiality, evidence integrity, independence, and honest
 qualification claims remain essential throughout development.
 
@@ -45,12 +45,12 @@ qualification claims remain essential throughout development.
 | Area | Mismatch or open question | Required action |
 |---|---|---|
 | Project status | Historical documents describe zero implementations | Update current status while preserving incomplete foundation acceptance |
-| Skill contract section 4.1 | All source packages require metadata.yaml and evaluations/scenarios.yaml | Define explicit experimental versus stable applicability |
+| Skill contract section 4.1 | Unconditional source artifacts conflicted with deliberate drafts | Addressed by ADR-0014: reduced draft/experimental profile; full candidate/stable profile |
 | Metadata specification | Separate declarations assumed beyond frontmatter | Determine minimal machine-readable needs with actual consumers; avoid duplicate facts |
-| Evaluation and qualification | Formal model not exercised against these drafts | Develop usable records and criteria without weakening evidence or qualification boundaries |
-| Versioning/distribution | Release and mixed-maturity rules need operational validation | Reconcile artifact identity, versions, maturity labels, and package requirements |
+| Evaluation and qualification | Suite presence now maturity-based; formal model still unexercised | Develop usable records and criteria without weakening evidence or qualification boundaries |
+| Versioning/distribution | Source profile aligned by ADR-0014; release behavior unverified | Validate artifact identity, versions, mixed maturity, and distribution behavior |
 | Reference packs | Conditional local references must satisfy relevant packaging and provenance rules | Determine applicability without introducing implicit cross-skill dependencies |
-| Global invariants | Package conformance depends on applicable upstream requirements | Revise applicability coherently; do not declare an undocumented waiver |
+| Global invariants | INV-002 requires applicable package conformance | Statement retained; ADR-0014 changes upstream applicability without waiving invariants; broader review remains |
 | Foundation acceptance | Checkpoint 000.13 remains incomplete | Resolve or explicitly disposition contradictions before acceptance |
 | Skill boundaries | Some candidates overlap | Retain, narrow, or merge based on distinct triggers, responsibility, and deliverables |
 
@@ -126,8 +126,9 @@ Do not invent a passing score to retroactively qualify current drafts.
 
 ## Current Next Step
 
-Read the skill contract and directly affected packaging requirements in full.
-Prepare the smallest coherent draft/stable applicability revision, verify its
-effect on metadata, invariants, evaluation, and distribution, and record the
-decision. Resolve this before bulk restructuring skills. No framework tooling
-is needed for that review.
+Maturity-based source artifact presence is reconciled by ADR-0014. Next review
+the overlapping skill pairs and decide which boundaries are independently useful.
+Then use the selected package and evaluation pilots to determine whether full
+metadata and evidence records need simplification. Do not generate stubs or
+bulk-restructure skills before that evidence exists. Foundation acceptance and
+the overall 0.2 milestone remain incomplete.

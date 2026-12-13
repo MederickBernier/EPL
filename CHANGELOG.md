@@ -6,6 +6,10 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Reconciled source-artifact requirements through ADR-0014 and document version 0.2.0 of the skill contract, metadata, evaluation, and distribution specifications.
+- Allowed explicit reduced-profile draft/experimental packages while retaining full metadata and evaluation specifications for candidate/stable source packages.
+- Preserved qualification evidence, operational constraints, and schema version 0.1.0; no skill contents or qualifications changed.
+
 - Recorded 102 experimental skill drafts and zero qualifications.
 - Corrected README status, foundational specification count, and prototype packaging description.
 - Added the active 1.0 preparation path, five initial stable candidates, and reviewable release gates.
