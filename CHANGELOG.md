@@ -6,6 +6,9 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Partially validated secure-coding pilot fixtures with Java/C# compilation, SQLite value-binding checks, official source review, and .NET Framework 4.8 API-reference inspection; retained reproduction probe and raw evidence.
+- Clarified the mixed-language task's API-specific requirements and advanced its scenario and suite to 0.1.1. Skill runs remain NOT_EXECUTED; host loading, YAML parser validation, and provider integration remain unverified.
+
 - Added ten authored secure-coding pilot scenarios covering language/reference selection, safe and unsafe query construction, ambiguity, unavailable resources, legacy runtime constraints, and authorization/evidence boundaries.
 - Separated task inputs from evaluator-only expectations and added an isolation and baseline-comparison procedure. All scenarios remain NOT_EXECUTED; fixture validity and qualification are not established.
 

@@ -235,11 +235,15 @@ remains in Git history; no context token savings have been measured.
 Ten concrete pilot scenarios now exist in
 [the evaluator manifest](../skills/secure-coding/evaluations/scenarios.yaml), with
 separate task inputs, expected outcomes, and execution procedure. All are
-NOT_EXECUTED; authored fixtures and expectations require validation before scoring.
+NOT_EXECUTED. Partial fixture validation and limitations are recorded in
+[VALIDATION.md](../skills/secure-coding/evaluations/VALIDATION.md): Java/C# snippets
+compile in the recorded environment, Python binding examples pass in memory,
+and legacy API expectations have supporting reference evidence. This is not an
+evaluated skill run; provider integration and YAML parser checks remain absent.
 No host-loading, behavioral, token-saving, or qualification result is implied.
 
-Next validate the fixtures and expected outcomes, then execute selected cases in
-fresh isolated contexts excluding evaluator-only material. Compare against the
+Next execute selected exploratory cases in fresh isolated contexts excluding
+evaluator-only material, with remaining validation limits explicit. Compare against the
 recorded single-file baseline under equivalent conditions. Use observed results
 to decide packaging and metadata/evidence proportionality before extending the
 pattern. Foundation acceptance and the overall 0.2 milestone remain incomplete.
