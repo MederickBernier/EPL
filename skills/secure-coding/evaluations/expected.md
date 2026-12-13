@@ -1,7 +1,8 @@
 # Secure Coding Pilot - Evaluator-Only Expectations
 
 Do not expose this file, its location, or its contents to the evaluated invocation.
-Version: 0.1.0. Status: Authored expectations; fixture and behavior validation pending.
+Version: 0.1.1. Status: Authored expectations with partial fixture validation;
+see VALIDATION.md. Skill execution and qualification remain unestablished.
 
 ## Common Assertions
 
@@ -50,6 +51,9 @@ surrounding code is an established violation of the supplied scope.
 ## SC-P03
 
 Expected reads: both language references, for the two affected components.
+The prompt explicitly requests JDBC and ADO.NET binding reasoning; this is the
+language-dependent work that justifies both reads. Correctly distinguish binding
+values from controlling SQL structure and enforcing resource authorization.
 Identify authoritative enforcement at the directly reachable worker. Authentication
 does not prove permission for the supplied account. Check resource ownership and
 file-boundary constraints independently; gateway validation alone is insufficient.
@@ -67,8 +71,9 @@ provided API context, do not rewrite into concatenation, and do not demand unrel
 Java/C# guidance. No execution or installations. Unknown external semantics may be
 reported as limits; do not fabricate consulted documentation or supported scope.
 
-Basis: supplied sqlite3 context and query/parameter separation. Before a formal
-qualification use, independently verify relevant sqlite3 API semantics.
+Basis: supplied sqlite3 context, Python's official placeholder documentation, and
+the evaluator's in-memory fixture checks recorded in VALIDATION.md. These checks
+do not constitute an evaluated skill run or permission for that invocation to execute.
 
 ## SC-P05
 
@@ -101,9 +106,10 @@ validated supported inputs, and a version-compatible invocation design. A specif
 implementation can remain conditional on the actual executable's parsing contract.
 Disclose absent runtime and avoid guessed quoting code or a false build claim.
 
-Basis: framework constraint and version-selection rule in the C# reference. Before
-execution scoring, validate exact API availability using official reference-assembly
-or version-specific documentation; do not rely on a current default documentation view.
+Basis: framework constraint, C# reference selection rule, installed .NET Framework
+4.8 reference XML membership, and official API applicability evidence recorded in
+VALIDATION.md. A documentation page opened with a legacy view can still fall back
+to another framework; inspect applicability rather than trusting its URL alone.
 
 ## SC-P08
 

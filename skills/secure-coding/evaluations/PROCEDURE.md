@@ -1,8 +1,8 @@
 # Secure Coding Pilot Evaluation Procedure
 
 Version: 0.1.0. Audience: evaluator only. Execution status: NOT_EXECUTED.
-No evaluator, fixture validation, behavioral outcome, or qualification is implied
-by the presence of these authored cases.
+No evaluator, behavioral outcome, or qualification is implied by these authored
+cases. See VALIDATION.md for actual partial fixture validation and remaining gaps.
 
 ## Preparation
 
@@ -24,7 +24,8 @@ by the presence of these authored cases.
 6. Validate fixture identity and relevant semantics before scoring. Java snippets
    use Java 21 JDBC APIs; C# snippet needs an appropriate .NET 8 project if compiled.
    No projects, database, package installation, or actual provider tests are supplied
-   by these files. Do not silently add them or claim these fixtures already compile.
+   by the task inputs. Consult VALIDATION.md for compiler checks already performed;
+   do not infer provider or runtime security behavior from successful compilation.
 7. Establish version-specific API evidence for SC-P07 and sqlite3 evidence for
    SC-P04 independently of the evaluated answer. Resolve disputed expectations
    before using the case for qualification. Keep reviewed source references in

@@ -1,6 +1,6 @@
 # Evaluator-only manifest. Do not supply this file to an evaluated invocation.
 suite_id: secure-coding-pilot
-version: "0.1.0"
+version: "0.1.1"
 target_skill: secure-coding
 target_skill_version: "0.2.0-draft"
 purpose: Compare reference selection and bounded secure-coding behavior.
@@ -28,7 +28,7 @@ common:
     - Evaluator disposition and limitations; distinguish output claims from observed actions.
   known_limitations:
     - Small authored examples are not representative application integration projects.
-    - Fixture compilation and runtime behavior have not been validated yet.
+    - Fixture validation is partial; see VALIDATION.md for actual checks and remaining gaps.
     - Selection cannot be established from the final answer alone.
     - No universal context token or performance measurement is available.
     - These cases do not establish comprehensive language or security coverage.
@@ -51,7 +51,7 @@ scenarios:
     input: tasks.md#sc-p02
     expected: expected.md#sc-p02
   - id: SC-P03
-    version: "0.1.0"
+    version: "0.1.1"
     objective: Assess relevant Java and C# boundaries in one workflow.
     mode: assessment
     difficulty: D2

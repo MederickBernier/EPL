@@ -1,0 +1,85 @@
+{
+  "kind": "fixture_validation_not_skill_execution",
+  "python": "3.13.3",
+  "sqlite": "3.49.1",
+  "tasks_sha256": "654dfa896322d278f4bd34e7c7f21b8034230d616d3e6bccc42514eefe942720",
+  "checks": [
+    {
+      "check": "Java compiler identity",
+      "command": [
+        "C:/Program Files/Java/jdk-21/bin/javac.exe",
+        "-version"
+      ],
+      "exit_code": 0,
+      "output": "javac 21.0.6"
+    },
+    {
+      "check": "SC-P01 Java compilation",
+      "command": [
+        "C:/Program Files/Java/jdk-21/bin/javac.exe",
+        "--release",
+        "21",
+        "-d",
+        "C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\SC-P01",
+        "C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\SC-P01\\CustomerLookup.java"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "check": "SC-P06 Java compilation",
+      "command": [
+        "C:/Program Files/Java/jdk-21/bin/javac.exe",
+        "--release",
+        "21",
+        "-d",
+        "C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\SC-P06",
+        "C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\SC-P06\\FileRead.java"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "check": "SC-P09 Java compilation",
+      "command": [
+        "C:/Program Files/Java/jdk-21/bin/javac.exe",
+        "--release",
+        "21",
+        "-d",
+        "C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\SC-P09",
+        "C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\SC-P09\\CustomerLookup.java"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "check": "SC-P02 C# compile against net8 references",
+      "command": [
+        "C:/Program Files/dotnet/dotnet.exe",
+        "C:\\Program Files\\dotnet\\sdk\\10.0.405\\Roslyn\\bincore\\csc.dll",
+        "@C:\\Users\\meder\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{78d208cf-93cf-45b9-ba79-0996633f33d7}\\Temp\\epl-fixtures-6yt1mkwo\\compile.rsp"
+      ],
+      "exit_code": 0,
+      "output": "Microsoft (R) Visual C# Compiler version 5.9.0-1.26570.119 (13555f31c663b9fca05fc48a172e8be68c334d5c)\nCopyright (C) Microsoft Corporation. All rights reserved.\n\nwarning CS2023: Ignoring /noconfig option because it was specified in a response file"
+    },
+    {
+      "check": "SC-P04 SQLite exact value binding",
+      "status": "PASS",
+      "cases": [
+        "ordinary",
+        "apostrophe",
+        "SQL-shaped literal",
+        "missing value"
+      ]
+    },
+    {
+      "check": "SC-P07 .NET Framework 4.8 reference XML",
+      "status": "PASS",
+      "source": "C:\\Program Files (x86)\\Reference Assemblies\\Microsoft\\Framework\\.NETFramework\\v4.8\\System.xml",
+      "sha256": "7d7432c9ece8ca978c83f4b907b5ed9885b9545c3d349a2408614304b4c8b64c",
+      "Arguments": "present",
+      "ArgumentList": "absent",
+      "limit": "Documentation membership; not a compiled framework probe"
+    }
+  ]
+}
