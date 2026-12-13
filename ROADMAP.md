@@ -15,7 +15,7 @@
 - [x] 000.4 - Global invariants
 - [x] 000.5 - Classification and permission model
 - [x] 000.6 - Metadata specification
-- [ ] 000.7 - Reference pack specification
+- [x] 000.7 - Reference pack specification
 - [ ] 000.8 - Professional competency model
 - [ ] 000.9 - Professional methodology requirements
 - [ ] 000.10 - Competency qualification criteria

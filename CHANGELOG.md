@@ -73,6 +73,22 @@ will be documented in this file.
 - Structural, semantic, and cross-artifact validation.
 - Controlled extension namespace requirements.
 - ADR-0007 documenting sixteen accepted decisions.
+- Reference pack specification (EPL-SPEC-0007).
+- Sixteen normative reference management components.
+- Central reference maintenance and independent distribution.
+- Stable reference identifiers and multi-dimensional classification.
+- Structured technical knowledge and source provenance.
+- Third-party licensing and attribution requirements.
+- Independent reference versioning.
+- Explicit, acyclic reference dependencies.
+- Progressive reference loading requirements.
+- External reference availability and degradation policies.
+- Volatility-dependent reference freshness requirements.
+- Reference trust and authorization boundaries.
+- Independent reference packaging requirements.
+- Layered reference verification.
+- Material change impact and qualification reassessment.
+- ADR-0008 documenting sixteen accepted decisions.
 
 ### Status
 

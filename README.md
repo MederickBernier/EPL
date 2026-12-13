@@ -52,6 +52,7 @@ authoritative EPL foundation.
 | [Global Invariants](specification/invariants.md) | Non-negotiable structural, execution, authorization, evidence, security, verification, competency, and governance properties. |
 | [Classification and Permission Model](specification/permission-model.md) | Functional classifications, operational capabilities, authorization boundaries, and host enforcement requirements. |
 | [Skill Metadata Specification](specification/metadata-schema.md) | Declarative metadata, identity, lifecycle, competency, capabilities, references, compatibility, and validation. |
+| [Reference Pack Specification](specification/reference-pack.md) | Shared technical knowledge, provenance, applicability, licensing, dependencies, packaging, and reference verification. |
 
 Architectural decisions are maintained in the
 [decisions](decisions/) directory.
