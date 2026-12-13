@@ -226,13 +226,16 @@ Do not invent a passing score to retroactively qualify current drafts.
 
 ## Current Next Step
 
-Maturity-based source artifact presence is reconciled by ADR-0014. The initial
-boundary review identifies five useful responsibility distinctions and three
-recommended consolidations, including the additional AI impact-review overlap.
 The three consolidations are implemented with historical names and replacement
-guidance in the catalog. Next begin the secure-coding conditional-reference pilot,
-retaining the generic method in SKILL.md and adding only useful Java/C# guidance.
-Use package and evaluation pilots to test loading and determine metadata/evidence
-proportionality. Do not generate
-stubs or bulk-restructure skills before that evidence exists. Foundation
-acceptance and the overall 0.2 milestone remain incomplete.
+guidance in the catalog. The secure-coding conditional-reference package is now
+implemented as 0.2.0-draft, with a generic core and Java/C# references. Structural
+inspection is not behavioral or host-loading evaluation. The original baseline
+remains in Git history; no context token savings have been measured.
+
+Next establish concrete selection and behavior scenarios for this pilot before
+extending the pattern. Include Java-only, C#-only, mixed, unknown, unsupported
+language, and unavailable-reference cases, plus normal, already-valid, ambiguity,
+failure, and authorization cases. Separate evaluator expectations from task inputs.
+Use results to decide packaging and metadata/evidence proportionality. Do not
+bulk-restructure the catalog before that evidence exists. Foundation acceptance
+and the overall 0.2 milestone remain incomplete.

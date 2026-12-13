@@ -6,6 +6,9 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Implemented the secure-coding 0.2.0-draft conditional-reference package with language-agnostic core instructions and selected Java/C# guidance.
+- Added version-aware official source links, explicit unsupported-language behavior, and planned selection cases; host loading, behavioral equivalence, and token savings remain unverified.
+
 - Consolidated ai-generated-code-review into code-review, ai-security-review into secure-code-review, and ai-change-impact-review into impact-analysis.
 - Preserved useful authorship-independent checks and advanced the three survivors to 0.2.0-draft; no qualification is claimed.
 - Removed duplicate active entry points, retained retired names and replacement guidance in the catalog, and updated the active inventory to 99 skills. External installations are not modified.

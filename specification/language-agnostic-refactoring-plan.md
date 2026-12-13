@@ -1,6 +1,6 @@
 # Language-Agnostic Skills and Conditional References
 
-Status: Reference restructuring proposed; inventory updated after three skill consolidations.
+Status: First secure-coding reference package implemented; behavioral/loading evaluation pending. Inventory updated after three skill consolidations.
 Plan version: 0.1.0-draft.
 
 ## Direction
@@ -221,7 +221,7 @@ skills/static-analysis/references/roslyn.md
 skills/static-analysis/references/spotbugs.md
 ```
 
-These paths are planned, not existing files or approved support claims.
+The secure-coding paths now exist in the first pilot package. The static-analysis paths remain planned. File existence does not establish evaluated support or host loading behavior.
 
 ## Entry-Point Selection Contract
 
