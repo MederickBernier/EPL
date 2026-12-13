@@ -24,6 +24,8 @@ The underlying engineering methodology is EPL's primary asset. AI skills are its
 
 See the [Project Charter](specification/charter.md) for the authoritative project purpose, objectives, scope, and boundaries.
 
+Browse the [Skill Catalog](CATALOG.md) for all 102 draft skills, grouped into twelve categories with descriptions and links to their instructions. Draft availability does not imply evaluation or qualification.
+
 ## Core Direction
 
 - Standalone engineering skills.
