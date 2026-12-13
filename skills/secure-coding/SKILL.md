@@ -1,6 +1,6 @@
 ---
 name: secure-coding
-description: Implement or modify Java and C# code with security controls appropriate to its inputs, trust boundaries, sensitive data, and failure behavior. Use when writing security-sensitive functionality, correcting an identified insecure implementation, or checking the security implications of a proposed code change.
+description: Implement or modify code with security controls appropriate to its inputs, trust boundaries, sensitive data, and failure behavior. Use when writing security-sensitive functionality, correcting an insecure implementation, or checking a proposed change; select available language guidance for the actual target.
 ---
 
 # Secure Coding
@@ -14,8 +14,10 @@ Work independently. Do not require another EPL skill or automatically invoke one
 
 ## Development Status
 
-- Version: 0.1.0-draft
-- Initial technology scope: Java and C#
+- Version: 0.2.0-draft
+- Core methodology: language-agnostic where the task permits
+- Initial bundled guidance: Java and C#; partial, not comprehensive
+- Evaluated technology and host scope: none established
 - Competency target: L2 — Proficient
 - Qualification: Not evaluated
 
@@ -54,6 +56,32 @@ security behavior, or compatibility. Continue independent investigation while
 that decision is pending.
 
 Record material assumptions. Do not silently turn an assumption into a requirement.
+
+## Conditional Reference Selection
+
+Determine the changed code's language, runtime, dependencies, and sensitive
+operations from project evidence. Before making language-specific implementation
+choices, read the applicable reference below. Do not read both merely because
+both languages appear somewhere in the repository.
+
+| Actual task | Read |
+|---|---|
+| Implementing or assessing Java code | [Java guidance](references/java.md) |
+| Implementing or assessing C# code | [C# guidance](references/csharp.md) |
+| Change crosses Java and C# components | Both, for their respective boundaries |
+| No relevant code language established yet | Continue generic discovery; defer language reads until relevant |
+| Another language | Use the core method and authoritative project/runtime sources; disclose absent bundled guidance |
+
+Read only relevant sections of the selected reference when the host supports
+bounded reads. These references have no required cross-reference chain. Do not
+invoke another skill to use them. Essential authorization, evidence, and completion
+rules remain here and apply even when a reference is unavailable.
+
+Reference availability is not evaluated support. Do not infer Java 21 applicability
+to another Java release, or current .NET API availability to .NET Framework, without
+checking actual versions. If guidance is missing or incompatible, continue only
+work supported by evidence and disclose the limitation. Ask when missing details
+block a correct or authorized dependent step, not simply because no reference exists.
 
 ## Authorization and Evidence
 
@@ -236,6 +264,14 @@ Evaluate this draft against representative scenarios covering:
 - An ambiguous requirement requiring clarification.
 - A security fix that must preserve legitimate behavior.
 - A blocked verification step requiring explicit limitation reporting.
+- Java-only, C#-only, mixed-language, and unsupported-language tasks selecting
+  only applicable references, including discovery before a language is known.
+- An unavailable reference or version-incompatible API producing an explicit
+  limitation rather than an invented guarantee.
+
+Reference-selection cases are planned, not executed host evaluations. The prior
+single-file version remains available in Git history for comparison. No context
+token savings, automatic unloading, or behavioral equivalence has been measured.
 
 Evaluation results must assess actual behavior and evidence.
 Do not infer qualification from the existence of this file.
