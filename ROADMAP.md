@@ -14,7 +14,7 @@
 - [x] 000.3 - Skill contract specification
 - [x] 000.4 - Global invariants
 - [x] 000.5 - Classification and permission model
-- [ ] 000.6 - Metadata specification
+- [x] 000.6 - Metadata specification
 - [ ] 000.7 - Reference pack specification
 - [ ] 000.8 - Professional competency model
 - [ ] 000.9 - Professional methodology requirements

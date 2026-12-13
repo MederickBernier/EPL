@@ -51,6 +51,7 @@ authoritative EPL foundation.
 | [Common Skill Contract](specification/skill-contract.md) | Mandatory skill structure, execution contracts, evidence, deliverables, verification, and completion semantics. |
 | [Global Invariants](specification/invariants.md) | Non-negotiable structural, execution, authorization, evidence, security, verification, competency, and governance properties. |
 | [Classification and Permission Model](specification/permission-model.md) | Functional classifications, operational capabilities, authorization boundaries, and host enforcement requirements. |
+| [Skill Metadata Specification](specification/metadata-schema.md) | Declarative metadata, identity, lifecycle, competency, capabilities, references, compatibility, and validation. |
 
 Architectural decisions are maintained in the
 [decisions](decisions/) directory.

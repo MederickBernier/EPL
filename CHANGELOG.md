@@ -61,6 +61,18 @@ will be documented in this file.
 - Destructive and high-impact operation requirements.
 - Host enforcement and portability boundaries.
 - ADR-0006 documenting sixteen accepted decisions.
+- Skill metadata specification (EPL-SPEC-0006).
+- Declarative YAML metadata requirements.
+- Required metadata groups and field constraints.
+- Independent metadata schema versioning.
+- Six skill lifecycle states.
+- Execution mode and capability declarations.
+- Structured competency and evaluation references.
+- Distinction between intended and verified compatibility.
+- Fourteen metadata-specific requirements.
+- Structural, semantic, and cross-artifact validation.
+- Controlled extension namespace requirements.
+- ADR-0007 documenting sixteen accepted decisions.
 
 ### Status
 
