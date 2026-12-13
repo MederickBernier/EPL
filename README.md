@@ -48,6 +48,7 @@ authoritative EPL foundation.
 |---|---|
 | [Project Charter](specification/charter.md) | Project identity, objectives, scope, and boundaries. |
 | [Design Principles and Non-Goals](specification/design-principles.md) | Skill design philosophy, evidence handling, and interpretation of project non-goals. |
+| [Common Skill Contract](specification/skill-contract.md) | Mandatory skill structure, execution contracts, evidence, deliverables, verification, and completion semantics. |
 
 Architectural decisions are maintained in the
 [decisions](decisions/) directory.

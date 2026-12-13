@@ -26,6 +26,16 @@ will be documented in this file.
 - Conceptual skill completion states.
 - ADR-0003 documenting twelve accepted design
   decisions.
+- Common skill contract specification (EPL-SPEC-0003).
+- Eighteen common skill contract components.
+- Minimum skill source package requirements.
+- Stable skill identity and execution mode requirements.
+- Formal input, precondition, and evidence contracts.
+- Common deliverable assurance requirements.
+- Formal completion states and selection semantics.
+- Skill verification and stop condition requirements.
+- Supporting utility and contract extension requirements.
+- ADR-0004 documenting sixteen accepted contract decisions.
 
 ### Status
 

@@ -11,8 +11,7 @@
 - [x] 000.0 - Repository initialization
 - [x] 000.1 - Project charter
 - [x] 000.2 - Design principles and non-goals
-- [ ] 000.3 - Skill contract specification
-- [ ] 000.3 - Skill contract specification
+- [x] 000.3 - Skill contract specification
 - [ ] 000.4 - Global invariants
 - [ ] 000.5 - Classification and permission model
 - [ ] 000.6 - Metadata specification
