@@ -239,3 +239,34 @@ EPL may progressively expand into:
 - AI-assisted engineering assurance.
 
 The candidate catalog provides a development direction rather than a mandatory implementation commitment.
+
+## Candidate Experiment - Compact Instructions and Progressive Loading
+
+**Status:** Proposed; no skill packaging change approved or implemented.
+
+Evaluate reducing skill context cost while preserving understandable instructions,
+independent invocation, authorization boundaries, and evidence integrity.
+
+- Try compact structured Markdown before introducing a custom instruction language.
+- Remove redundant wording while keeping conditions, control flow, deliverables,
+  and completion rules explicit. Measure tokens rather than assuming fewer
+  characters or abbreviated notation is cheaper.
+- Consider a small SKILL.md entry point with task-specific or language-specific
+  reference files, loaded only when the selected task needs them.
+- Keep objective, scope, mode selection, essential constraints, and reference
+  loading instructions in the entry point. Conditional references must not hide
+  rules needed to select or execute the task safely.
+- Split into separately invocable skills only when responsibilities are independently
+  useful; use internal references for variants of the same responsibility.
+- Preserve the current single-file drafts as the baseline until an experiment
+  justifies a packaging change. Do not bulk-restructure the catalog yet.
+
+Pilot one representative skill and compare the existing and candidate versions
+on equivalent normal, ambiguous, failure, and authorization-sensitive tasks.
+Assess task quality, missed instructions, unsupported claims, clarification
+behavior, actual reference loading, and total context tokens. Record the host
+and version because discovery and loading behavior can vary by environment.
+
+If shared instructions later require centralized maintenance, evaluate assembling
+them into standalone distribution packages rather than requiring implicit
+cross-skill dependencies.
