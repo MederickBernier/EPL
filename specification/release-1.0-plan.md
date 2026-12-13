@@ -248,7 +248,14 @@ records two useful technical outcomes (SC-P01/P02) and two tool-blocked attempts
 evidence is missing or execution was blocked; six other cases remain NOT_EXECUTED.
 No qualification, host compatibility, or token-saving claim is established.
 
-Next establish responsive non-shell file access and observable action evidence,
-then retry blocked cases in fresh contexts without weakening their restrictions.
-Run remaining selection cases and a matched single-file baseline before deciding
-whether to extend the pattern. Foundation acceptance and milestone 0.2 remain incomplete.
+The [second run report](../skills/secure-coding/evaluations/runs/pilot-002/REPORT.md)
+adds useful technical results for SC-P03/P05/P06/P07. A no-op non-shell tool check
+returned a managed-execution prerequisite error requiring a usable CODEX_CLI_PATH;
+no repository or global environment changes were made. SC-P09/P10 remain blocked,
+not passed. SC-P04/P08 and a matched single-file baseline remain unattempted.
+
+Next exercise supported remaining cases and the matched baseline. Retain the
+restricted cases until a responsive permitted file-access backend is available;
+do not weaken their permissions. Independent loading evidence is still absent,
+so these results do not justify catalog-wide progressive loading. Foundation
+acceptance and milestone 0.2 remain incomplete.

@@ -6,6 +6,9 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Diagnosed the non-shell tool backend prerequisite with a no-op check; command-prohibited cases remain blocked without changing permissions or global environment settings.
+- Recorded pilot-002 with four additional bounded technical outcomes (mixed language, unknown language, unavailable reference, and legacy runtime). Independent loading evidence remains unavailable; no full scenario pass or qualification is claimed.
+
 - Executed four fresh-context secure-coding exploratory attempts and retained task snapshots, returned responses, provenance, and assessment in pilot-001.
 - Observed two useful technical outcomes and two pre-task tool blockages; independent loading traces remain unavailable, so no full scenario pass or qualification is claimed. Six cases and the baseline comparison remain unexecuted.
 
