@@ -4,6 +4,13 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ## [Unreleased]
 
+### Release Preparation
+
+- Recorded 102 experimental skill drafts and zero qualifications.
+- Corrected README status, foundational specification count, and prototype packaging description.
+- Added the active 1.0 preparation path, five initial stable candidates, and reviewable release gates.
+- Recorded unresolved packaging, qualification, and cross-specification reconciliation work; foundation acceptance and skill qualification remain incomplete.
+
 ### Added
 
 #### Repository Foundation — Checkpoint 000.0

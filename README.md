@@ -5,7 +5,7 @@ Portable, professionally grounded, evidence-driven engineering practices for AI-
 ## Project Status
 
 - **Version:** `0.1.0-draft`
-- **Status:** Foundation development
+- **Status:** 102 experimental skill drafts; none qualified
 - **Current phase:** 000 — Foundation
 - **Current checkpoint:** 000.12 — Versioning and Distribution Policy
 - **License:** Apache-2.0
@@ -64,9 +64,9 @@ Architectural decisions are maintained in the [decisions](decisions/) directory.
 
 ### Specification Status
 
-The eleven specifications listed above have been established through their respective architectural decision checkpoints.
+The twelve specifications listed above have been established through their respective architectural decision checkpoints.
 
-They remain subject to cross-specification reconciliation during checkpoint 000.13.
+They remain subject to cross-specification reconciliation during checkpoint 000.13. Packaging requirements have not yet been aligned with the single-file experimental drafts; full conformance is not claimed.
 
 Establishing a specification does not independently establish that it has been implemented or validated against reference skills.
 
@@ -90,21 +90,17 @@ Competency levels do not represent professional accreditation or human-equivalen
 
 ## Skill Architecture
 
-Each skill is independently invocable and conforms to the EPL common skill contract.
+Each skill is intended to be independently invocable. Current drafts have not been evaluated for full EPL contract conformance.
 
-The minimum development package consists of:
+The current experimental package contains one entry point:
 
 ```text
-skill-name/
-├── SKILL.md
-├── metadata.yaml
-└── evaluations/
-    └── scenarios.yaml
+skill-name/SKILL.md
 ```
 
-Additional references, methodologies, scripts, templates, and evaluation fixtures may be introduced when justified.
+Add references and evaluation artifacts when justified. Existing specifications require additional source artifacts; draft/stable applicability and stable packaging remain open reconciliation work in the [1.0 Release Plan](specification/release-1.0-plan.md).
 
-Skills SHALL NOT require other EPL skills, autonomous agents, or orchestration to execute their declared responsibilities.
+Skills must not require other EPL skills, agents, or orchestration to perform their declared responsibilities.
 
 ## Evaluation and Qualification
 
@@ -138,15 +134,17 @@ EPL is not:
 - A replacement for human engineering judgment.
 - A universal guarantee of software correctness or security.
 
-## Initial Reference Skills
+## Initial Stable Candidates
 
-The first three reference implementations are planned as:
+All five candidates are currently experimental drafts:
 
-1. **Secure Coding** — Secure implementation and review.
-2. **Defensive Programming** — Correctness, invariants, and failure handling.
-3. **Static Analysis** — Tool-based analysis and evidence interpretation.
+1. **Secure Coding** - Secure implementation practices.
+2. **Defensive Programming** - Invariants, ownership, and failure handling.
+3. **Static Analysis** - Analyzer execution and evidence interpretation.
+4. **Static Analysis Remediation** - Correct validated findings while preserving contracts.
+5. **Authentication Review** - Identity verification and session lifecycle.
 
-These implementations will help validate and refine the foundational specifications.
+The 1.0 target is a qualified subset with the remaining catalog explicitly experimental. Candidate selection does not imply readiness.
 
 ## Development
 
@@ -160,9 +158,9 @@ EPL follows an **Iterative Cascade** development approach:
 6. Reconcile identified deficiencies.
 7. Progressively expand the library.
 
-The foundation is currently under development.
+Development prioritizes working skills, proportionate governance, and evidence from usage. Formal foundation acceptance remains incomplete.
 
-No EPL skills have yet been implemented or qualified.
+All 102 catalog entries have initial SKILL.md drafts. Structural inventory checks have been performed; behavioral evaluation, host compatibility, and competency qualification have not been established. See the [1.0 Release Plan](specification/release-1.0-plan.md) for active milestones and release gates. Milestone labels do not represent published versions.
 
 See [ROADMAP.md](ROADMAP.md) for development progress and [CHANGELOG.md](CHANGELOG.md) for changes.
 

@@ -6,13 +6,35 @@
 |---|---|
 | Project | Engineering Practice Library |
 | Version | 0.1.0-draft |
-| Current Phase | 000 — Foundation |
-| Current Checkpoint | 000.13 — Foundation Acceptance Review |
+| Current Work | 0.2 milestone - Project and Specification Reconciliation |
+| Foundation Checkpoint | 000.13 - Acceptance remains incomplete |
 | Development Methodology | Iterative Cascade |
 | Foundation Status | In progress |
-| Implemented Skills | 0 |
+| Draft Skills | 102 |
+| Behaviorally Evaluated Skills | 0 |
 | Qualified Skills | 0 |
 | Stable Release | Not published |
+
+## Active Path to 1.0
+
+The [1.0 Release Plan](specification/release-1.0-plan.md) defines active work,
+reconciliation items, and release gates. Target a qualified subset, with the
+remaining catalog explicitly experimental. Initial candidates are secure-coding,
+defensive-programming, static-analysis, static-analysis-remediation, and
+authentication-review.
+
+- [ ] 0.2 - Reconcile requirements, project status, and skill boundaries.
+- [ ] 0.3 - Pilot language-agnostic cores and conditional references.
+- [ ] 0.4 - Establish and exercise meaningful evaluation cases.
+- [ ] 0.5 - Refine stable candidates and necessary technical guidance.
+- [ ] 0.6 - Validate host behavior and representative real usage.
+- [ ] 0.9 - Prepare qualified, verified release candidate packages.
+- [ ] 1.0 - Review and publish the authorized stable release.
+
+Milestones are planning labels; library and skill versions remain unchanged.
+Historical phase sections below retain the original foundation sequence; they
+do not imply existing drafts are absent or formally qualified. Foundation
+acceptance remains incomplete.
 
 ## Development Philosophy
 
