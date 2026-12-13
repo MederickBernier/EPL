@@ -6,7 +6,8 @@ Status: Working plan; specification reconciliation remains incomplete.
 ## Release Scope
 
 Target a stable, qualified subset with the remaining catalog clearly experimental.
-The repository contains 102 initial skill drafts, not 102 demonstrated capabilities.
+The original 102 drafts now comprise 99 active skills and three consolidated
+historical names, not 99 demonstrated capabilities.
 No behavioral qualification or host compatibility has been established by the
 structural checks performed so far.
 
@@ -52,7 +53,7 @@ qualification claims remain essential throughout development.
 | Reference packs | Conditional local references must satisfy relevant packaging and provenance rules | Determine applicability without introducing implicit cross-skill dependencies |
 | Global invariants | INV-002 requires applicable package conformance | Statement retained; ADR-0014 changes upstream applicability without waiving invariants; broader review remains |
 | Foundation acceptance | Checkpoint 000.13 remains incomplete | Resolve or explicitly disposition contradictions before acceptance |
-| Skill boundaries | Some candidates overlap | Retain, narrow, or merge based on distinct triggers, responsibility, and deliverables |
+| Skill boundaries | Initial review complete; three authorship-based duplicates consolidated | Validate remaining distinctions through usage and host-selection cases |
 
 Read affected specifications in full before revising requirements. Preserve
 identifiers and history, update relevant versions and decision records, and trace
@@ -72,9 +73,10 @@ Do not preserve the catalog count at the expense of useful boundaries.
 
 ### Boundary Review Results
 
-Status: Initial source review complete; recommendations are not host-selection
-test results. No skill has been renamed, merged, retired, or qualified by this
-review. The inventory remains 102 drafts until consolidation is implemented.
+Status: Initial source review complete; three recommended consolidations are now
+implemented. The tables below preserve the review rationale; they are not
+host-selection test results. The active inventory is 99 drafts; no qualification
+has been established.
 
 Selection should follow the requested engineering outcome, not the author's
 identity. Supporting analysis may overlap without requiring automatic invocation
@@ -102,6 +104,23 @@ their immediate questions are whether reported results are supported and whether
 the delivered solution satisfies the original request. Neither is a replacement
 for code review. Their broader naming and remaining overlaps should be tested
 through real use rather than resolved by speculative renaming.
+
+### Implemented Consolidations
+
+- ai-generated-code-review into code-review.
+- ai-security-review into secure-code-review.
+- ai-change-impact-review into impact-analysis.
+
+The three survivors advance from 0.1.0-draft to 0.2.0-draft. Their added checks
+cover actual APIs and runtime versions, weak or self-confirming tests, unsupported
+claims, unsafe controls, actual product AI boundaries when present, and collateral
+changes. Core operating constraints remain intact. No specialized reference files
+were needed for these concise additions.
+
+Old entry points are removed from the active skills directory, with names and
+replacement links retained in the catalog and full prior content in Git history.
+Old catalog IDs are reserved, not reassigned. These are source consolidations,
+not runtime aliases or automatic uninstallations of external copies.
 
 ### Selection Cases for Later Evaluation
 
@@ -210,8 +229,10 @@ Do not invent a passing score to retroactively qualify current drafts.
 Maturity-based source artifact presence is reconciled by ADR-0014. The initial
 boundary review identifies five useful responsibility distinctions and three
 recommended consolidations, including the additional AI impact-review overlap.
-Next implement or explicitly disposition these recommendations with preserved
-history and consistent catalog updates. Then use package and evaluation pilots
-to test loading and determine metadata/evidence proportionality. Do not generate
+The three consolidations are implemented with historical names and replacement
+guidance in the catalog. Next begin the secure-coding conditional-reference pilot,
+retaining the generic method in SKILL.md and adding only useful Java/C# guidance.
+Use package and evaluation pilots to test loading and determine metadata/evidence
+proportionality. Do not generate
 stubs or bulk-restructure skills before that evidence exists. Foundation
 acceptance and the overall 0.2 milestone remain incomplete.

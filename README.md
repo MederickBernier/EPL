@@ -5,7 +5,7 @@ Portable, professionally grounded, evidence-driven engineering practices for AI-
 ## Project Status
 
 - **Version:** `0.1.0-draft`
-- **Status:** 102 experimental skill drafts; none qualified
+- **Status:** 99 active experimental skill drafts; three consolidated historical names; none qualified
 - **Current phase:** 000 — Foundation
 - **Current checkpoint:** 000.12 — Versioning and Distribution Policy
 - **License:** Apache-2.0
@@ -24,7 +24,7 @@ The underlying engineering methodology is EPL's primary asset. AI skills are its
 
 See the [Project Charter](specification/charter.md) for the authoritative project purpose, objectives, scope, and boundaries.
 
-Browse the [Skill Catalog](CATALOG.md) for all 102 draft skills, grouped into twelve categories with descriptions and links to their instructions. Draft availability does not imply evaluation or qualification.
+Browse the [Skill Catalog](CATALOG.md) for all 99 active draft skills, grouped into twelve categories with descriptions and links to their instructions. Draft availability does not imply evaluation or qualification.
 
 ## Core Direction
 
@@ -160,7 +160,7 @@ EPL follows an **Iterative Cascade** development approach:
 
 Development prioritizes working skills, proportionate governance, and evidence from usage. Formal foundation acceptance remains incomplete.
 
-All 102 catalog entries have initial SKILL.md drafts. Structural inventory checks have been performed; behavioral evaluation, host compatibility, and competency qualification have not been established. See the [1.0 Release Plan](specification/release-1.0-plan.md) for active milestones and release gates. Milestone labels do not represent published versions.
+The original 102 drafts now comprise 99 active skills and three consolidated historical names. Structural inventory checks have been performed; behavioral evaluation, host compatibility, and competency qualification have not been established. See the [1.0 Release Plan](specification/release-1.0-plan.md) for active milestones and release gates. Milestone labels do not represent published versions.
 
 See [ROADMAP.md](ROADMAP.md) for development progress and [CHANGELOG.md](CHANGELOG.md) for changes.
 

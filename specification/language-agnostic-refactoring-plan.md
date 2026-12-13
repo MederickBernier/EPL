@@ -1,6 +1,6 @@
 # Language-Agnostic Skills and Conditional References
 
-Status: Preparation proposal; no skill content or packaging changed.
+Status: Reference restructuring proposed; inventory updated after three skill consolidations.
 Plan version: 0.1.0-draft.
 
 ## Direction
@@ -35,7 +35,7 @@ structure only when actual volume justifies it.
 
 ## Complete Catalog Classification
 
-All 102 skills remain independently invocable. The following inventory identifies
+All 99 active skills remain independently invocable. The following inventory identifies
 reference candidates, not mandatory new files. Core-first skills can gain a
 reference later if real usage produces substantial specialized guidance.
 
@@ -194,12 +194,9 @@ reference later if real usage produces substantial specialized guidance.
 
 | Skill | Preparation |
 |---|---|
-| ai-generated-code-review | Core-first; do not duplicate broad language catalogs preemptively |
-| ai-security-review | Core-first; specialized product AI boundaries only when relevant |
 | ai-output-verification | Core-first; no initial language reference |
 | ai-requirements-validation | Core-first; no initial language reference |
 | ai-test-quality-review | Core-first; no initial language reference |
-| ai-change-impact-review | Core-first; no initial language reference |
 
 ## First Implementation Candidates
 
@@ -281,3 +278,12 @@ Roll out one skill at a time after reviewing pilot results. Keep one commit per
 skill change, including its entry point and required references together. Keep
 planning-only changes separate. Do not bulk-generate reference catalogs before
 their content has demonstrated value.
+
+## Consolidated Historical Entries
+
+The original inventory contained 102 skills. ai-generated-code-review was merged
+into code-review, ai-security-review into secure-code-review, and
+ai-change-impact-review into impact-analysis. Their useful checks remain in the
+survivors; reference planning now covers 99 active skills. See the catalog for
+retired names and migration guidance. No conditional-reference pilot is completed
+by these consolidations.

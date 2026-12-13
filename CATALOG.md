@@ -1,6 +1,6 @@
 # EPL Skill Catalog
 
-102 independently invocable engineering skills across 12 categories. Select a skill by the task you need to perform; category membership does not require running other skills.
+99 active independently invocable engineering skills across 12 categories. Select a skill by the task you need to perform; category membership does not require running other skills.
 
 **Status:** All entries are initial drafts. Catalog presence does not establish behavioral evaluation, formal EPL conformance, or competency qualification. The initial competency target is L2 — Proficient.
 
@@ -23,8 +23,8 @@ Core methods are intended to be language-agnostic where the responsibility permi
 | [EPL-09](#epl-09--infrastructure-and-operations) | Infrastructure and Operations | 8 |
 | [EPL-10](#epl-10--engineering-governance-and-quality) | Engineering Governance and Quality | 8 |
 | [EPL-11](#epl-11--documentation-and-repository-practices) | Documentation and Repository Practices | 6 |
-| [EPL-12](#epl-12--ai-engineering-assurance) | AI Engineering Assurance | 6 |
-| **Total** | **12 categories** | **102** |
+| [EPL-12](#epl-12--ai-engineering-assurance) | AI Engineering Assurance | 3 |
+| **Total** | **12 categories** | **99** |
 
 ## EPL-01 — Core Software Engineering
 
@@ -181,12 +181,9 @@ Core methods are intended to be language-agnostic where the responsibility permi
 
 | ID | Skill | Description |
 |---|---|---|
-| 097 | [ai-generated-code-review](skills/ai-generated-code-review/SKILL.md) | Evaluate AI-generated implementations for correctness and maintainability. |
-| 098 | [ai-security-review](skills/ai-security-review/SKILL.md) | Analyze security weaknesses introduced or overlooked by AI-assisted development. |
 | 099 | [ai-output-verification](skills/ai-output-verification/SKILL.md) | Verify technical claims, implementation results, and supporting evidence. |
 | 100 | [ai-requirements-validation](skills/ai-requirements-validation/SKILL.md) | Assess whether AI-generated solutions satisfy the original requirements. |
 | 101 | [ai-test-quality-review](skills/ai-test-quality-review/SKILL.md) | Evaluate the usefulness and correctness of AI-generated tests. |
-| 102 | [ai-change-impact-review](skills/ai-change-impact-review/SKILL.md) | Assess consequences and regressions introduced by AI-generated changes. |
 
 ## Choosing Between Overlapping Skills
 
@@ -204,12 +201,27 @@ Choose by the requested outcome:
 | Assess ongoing operational capability | operational-readiness-review |
 | Assess a specific release candidate | release-readiness-review |
 
-The [initial boundary review](specification/release-1.0-plan.md#boundary-review-results)
-recommends consolidating ai-generated-code-review into code-review,
-ai-security-review into secure-code-review, and ai-change-impact-review into
-impact-analysis. These are pending recommendations: all 102 draft entries above
-still exist. AI authorship alone does not change the underlying engineering
-contract. No automatic skill chaining is required.
+The [boundary review](specification/release-1.0-plan.md#boundary-review-results)
+led to three implemented consolidations. The replacement skills include the
+useful checks regardless of authorship. No automatic skill chaining is required.
+
+## Retired Names and Replacements
+
+The following experimental names were consolidated, not independently qualified.
+Their last standalone version was 0.1.0-draft. Prior content remains in Git history;
+these names are no longer active skill directories or runtime aliases. Update
+explicit invocations and installation selections to use the replacement.
+
+| Historical catalog ID | Retired name | Active replacement |
+|---|---|---|
+| 097 | ai-generated-code-review | [code-review](skills/code-review/SKILL.md) |
+| 098 | ai-security-review | [secure-code-review](skills/secure-code-review/SKILL.md) |
+| 102 | ai-change-impact-review | [impact-analysis](skills/impact-analysis/SKILL.md) |
+
+The three replacement skills are now version 0.2.0-draft and remain unqualified.
+Existing installations need an explicit update; removing repository directories
+neither uninstalls external copies nor creates host aliases. Retired catalog IDs
+are reserved historical references and are not reassigned.
 
 ## Maintaining This Catalog
 

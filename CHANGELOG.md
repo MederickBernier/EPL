@@ -6,6 +6,10 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Consolidated ai-generated-code-review into code-review, ai-security-review into secure-code-review, and ai-change-impact-review into impact-analysis.
+- Preserved useful authorship-independent checks and advanced the three survivors to 0.2.0-draft; no qualification is claimed.
+- Removed duplicate active entry points, retained retired names and replacement guidance in the catalog, and updated the active inventory to 99 skills. External installations are not modified.
+
 - Reviewed the planned skill-boundary comparisons and the additional AI change-impact overlap.
 - Recorded selection guidance, five retained distinctions, and three pending consolidation recommendations; no skill files, names, counts, or qualifications changed.
 

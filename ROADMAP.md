@@ -10,7 +10,8 @@
 | Foundation Checkpoint | 000.13 - Acceptance remains incomplete |
 | Development Methodology | Iterative Cascade |
 | Foundation Status | In progress |
-| Draft Skills | 102 |
+| Active Draft Skills | 99 |
+| Consolidated Historical Names | 3 |
 | Behaviorally Evaluated Skills | 0 |
 | Qualified Skills | 0 |
 | Stable Release | Not published |
@@ -26,9 +27,9 @@ authentication-review.
 Packaging applicability is reconciled by [ADR-0014](decisions/ADR-0014-maturity-based-source-packaging.md): reduced draft/experimental sources and full candidate/stable sources. Metadata proportionality, usable evaluation records, boundary review, and foundation acceptance remain open.
 
 The initial boundary review is recorded in the release plan: five responsibility
-distinctions are retained and three AI-authorship variants are recommended for
-consolidation. Implementation and host-selection validation remain pending;
-the inventory is still 102 drafts. This review does not complete milestone 0.2.
+distinctions are retained and three AI-authorship variants are consolidated into
+their general counterparts. The inventory is 99 active drafts plus three historical
+names. Host-selection validation remains pending; milestone 0.2 is not complete.
 
 - [ ] 0.2 - Reconcile requirements, project status, and skill boundaries.
 - [ ] 0.3 - Pilot language-agnostic cores and conditional references.
@@ -301,5 +302,5 @@ them into standalone distribution packages rather than requiring implicit
 cross-skill dependencies.
 
 Preparation inventory: [Language-Agnostic Skills and Conditional References](specification/language-agnostic-refactoring-plan.md).
-This proposal classifies all 102 skills and defines pilot sequencing, reference
+This proposal classifies all 99 active skills and defines pilot sequencing, reference
 selection, support boundaries, and validation before any skill restructuring.
