@@ -11,14 +11,24 @@ practices for AI-assisted software development.
 
 ## Overview
 
-The Engineering Practice Library (EPL) is a collection of
-independently invocable engineering skills designed to support
-software development, architecture, investigation, verification,
-security, and technical assurance.
+The Engineering Practice Library (EPL) is a library of
+engineering methodologies distributed as independently
+invocable AI skills.
 
-EPL emphasizes professional methodologies, explicit contracts,
-evidence-based conclusions, and progressively demonstrated
-competency.
+EPL supports software development, architecture,
+investigation, verification, security, modernization,
+and technical assurance.
+
+The project emphasizes professional methodologies,
+explicit contracts, evidence-based conclusions, and
+progressively demonstrated competency.
+
+The initial competency objective is proficient
+performance within a defined and evaluated scope.
+
+See the [Project Charter](specification/charter.md)
+for the authoritative project purpose, objectives,
+scope, and boundaries.
 
 ## Core Direction
 

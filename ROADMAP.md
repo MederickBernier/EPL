@@ -8,8 +8,8 @@
 
 ## Phase 000 - Foundation
 
-- [ ] 000.0 - Repository initialization
-- [ ] 000.1 - Project charter
+- [x] 000.0 - Repository initialization
+- [x] 000.1 - Project charter
 - [ ] 000.2 - Design principles and non-goals
 - [ ] 000.3 - Skill contract specification
 - [ ] 000.4 - Global invariants

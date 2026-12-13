@@ -12,6 +12,11 @@ will be documented in this file.
 - Initial project documentation.
 - Foundation architectural decisions.
 - Development roadmap.
+- Project charter defining project identity, objectives, scope, system boundaries, and success criteria.
+- Initial professional competency objectives.
+- Formal human authority and skill independence policies.
+- Evidence-driven project evolution policy.
+- ADR-0002 documenting the accepted charter decisions.
 
 ### Status
 
