@@ -56,6 +56,7 @@ The following specifications establish the authoritative EPL foundation.
 | [Professional Methodology Standard](specification/methodology-standard.md) | Common professional methodology obligations, investigation, technical decisions, verification, and methodological assurance. |
 | [Competency Qualification Standard](specification/qualification-standard.md) | Qualification gates, competency evidence, evaluation coverage, qualification decisions, reassessment, suspension, and reinstatement. |
 | [Evaluation Methodology Standard](specification/evaluation-standard.md) | Evaluation scenarios, fixtures, expected outcomes, evidence collection, scoring, repeatability, and evaluation validity. |
+| [Versioning and Distribution Policy](specification/versioning-distribution.md) | Artifact versioning, compatibility, release maturity, canonical packages, host adapters, release integrity, installation, and retirement. |
 
 Architectural decisions are maintained in the [decisions](decisions/) directory.
 

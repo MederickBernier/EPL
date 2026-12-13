@@ -55,7 +55,7 @@ The project prioritizes:
 ### Evaluation and Distribution
 
 - [x] 000.11 — Evaluation methodology
-- [ ] 000.12 — Versioning and distribution policy
+- [x] 000.12 — Versioning and distribution policy
 - [ ] 000.13 — Foundation acceptance review
 
 ### Foundation Completion Criteria

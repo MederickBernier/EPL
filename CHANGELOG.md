@@ -194,6 +194,27 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 - Versioned evaluation suite evolution.
 - ADR-0012 documenting sixteen accepted decisions.
 
+#### Versioning and Distribution — Checkpoint 000.12
+
+- Versioning and distribution policy (EPL-SPEC-0012).
+- Sixteen normative versioning and distribution components.
+- Independent semantic versioning for EPL artifacts.
+- Contract-based compatibility requirements.
+- Independent skill and specification versioning.
+- Development, preview, and stable release classes.
+- Canonical SKILL.md-based operational package.
+- Optional evidence-driven host adapters.
+- Source and distribution package separation.
+- Reference dependency packaging requirements.
+- Release manifests and content integrity requirements.
+- Qualification-aware publication requirements.
+- Mixed-maturity execution mode distribution.
+- Native host installation and update requirements.
+- Controlled deprecation and retirement.
+- Layered release validation.
+- Versioned distribution policy evolution.
+- ADR-0013 documenting sixteen accepted decisions.
+
 ### Documentation
 
 - Reconciled README foundational specification references.
