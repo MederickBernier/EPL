@@ -270,3 +270,7 @@ and version because discovery and loading behavior can vary by environment.
 If shared instructions later require centralized maintenance, evaluate assembling
 them into standalone distribution packages rather than requiring implicit
 cross-skill dependencies.
+
+Preparation inventory: [Language-Agnostic Skills and Conditional References](specification/language-agnostic-refactoring-plan.md).
+This proposal classifies all 102 skills and defines pilot sequencing, reference
+selection, support boundaries, and validation before any skill restructuring.
