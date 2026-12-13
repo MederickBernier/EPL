@@ -7,7 +7,7 @@
 | Project | Engineering Practice Library |
 | Version | 0.1.0-draft |
 | Current Phase | 000 — Foundation |
-| Current Checkpoint | 000.12 — Versioning and Distribution Policy |
+| Current Checkpoint | 000.13 — Foundation Acceptance Review |
 | Development Methodology | Iterative Cascade |
 | Foundation Status | In progress |
 | Implemented Skills | 0 |

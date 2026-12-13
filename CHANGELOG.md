@@ -221,7 +221,11 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 - Reconciled foundation checkpoint statuses in ROADMAP.md.
 - Consolidated changelog entries through checkpoint 000.11.
 - Preserved traceability to EPL-SPEC-0001 through EPL-SPEC-0011.
-- Preserved traceability to ADR-0001 through ADR-0012.
+- Preserved traceability to ADR-0001 through ADR-0013.
+- Corrected ADR-0001 filename to conform to the
+  four-digit identifier convention.
+- Reconciled the active foundation checkpoint in ROADMAP.md.
+- Updated architectural decision traceability through ADR-0013.
 
 ### Status
 
