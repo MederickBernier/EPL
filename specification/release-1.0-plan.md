@@ -232,10 +232,14 @@ implemented as 0.2.0-draft, with a generic core and Java/C# references. Structur
 inspection is not behavioral or host-loading evaluation. The original baseline
 remains in Git history; no context token savings have been measured.
 
-Next establish concrete selection and behavior scenarios for this pilot before
-extending the pattern. Include Java-only, C#-only, mixed, unknown, unsupported
-language, and unavailable-reference cases, plus normal, already-valid, ambiguity,
-failure, and authorization cases. Separate evaluator expectations from task inputs.
-Use results to decide packaging and metadata/evidence proportionality. Do not
-bulk-restructure the catalog before that evidence exists. Foundation acceptance
-and the overall 0.2 milestone remain incomplete.
+Ten concrete pilot scenarios now exist in
+[the evaluator manifest](../skills/secure-coding/evaluations/scenarios.yaml), with
+separate task inputs, expected outcomes, and execution procedure. All are
+NOT_EXECUTED; authored fixtures and expectations require validation before scoring.
+No host-loading, behavioral, token-saving, or qualification result is implied.
+
+Next validate the fixtures and expected outcomes, then execute selected cases in
+fresh isolated contexts excluding evaluator-only material. Compare against the
+recorded single-file baseline under equivalent conditions. Use observed results
+to decide packaging and metadata/evidence proportionality before extending the
+pattern. Foundation acceptance and the overall 0.2 milestone remain incomplete.

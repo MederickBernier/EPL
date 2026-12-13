@@ -6,6 +6,9 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Added ten authored secure-coding pilot scenarios covering language/reference selection, safe and unsafe query construction, ambiguity, unavailable resources, legacy runtime constraints, and authorization/evidence boundaries.
+- Separated task inputs from evaluator-only expectations and added an isolation and baseline-comparison procedure. All scenarios remain NOT_EXECUTED; fixture validity and qualification are not established.
+
 - Implemented the secure-coding 0.2.0-draft conditional-reference package with language-agnostic core instructions and selected Java/C# guidance.
 - Added version-aware official source links, explicit unsupported-language behavior, and planned selection cases; host loading, behavioral equivalence, and token savings remain unverified.
 
