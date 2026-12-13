@@ -36,6 +36,17 @@ will be documented in this file.
 - Skill verification and stop condition requirements.
 - Supporting utility and contract extension requirements.
 - ADR-0004 documenting sixteen accepted contract decisions.
+- Global invariant specification (EPL-SPEC-0004).
+- Forty global invariants across eight integrity domains.
+- Invariant applicability and verification requirements.
+- Five invariant verification states.
+- Invariant violation handling and evidence preservation.
+- Prohibition of invocation-level invariant waivers.
+- Mandatory invariant conformance gates for stable
+  qualification.
+- Specialized invariant preservation requirements.
+- ADR-0005 documenting twelve accepted invariant
+  governance decisions.
 
 ### Status
 

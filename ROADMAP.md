@@ -12,7 +12,7 @@
 - [x] 000.1 - Project charter
 - [x] 000.2 - Design principles and non-goals
 - [x] 000.3 - Skill contract specification
-- [ ] 000.4 - Global invariants
+- [x] 000.4 - Global invariants
 - [ ] 000.5 - Classification and permission model
 - [ ] 000.6 - Metadata specification
 - [ ] 000.7 - Reference pack specification
