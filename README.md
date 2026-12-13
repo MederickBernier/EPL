@@ -39,6 +39,19 @@ scope, and boundaries.
 - Progressive competency development
 - Human authority over engineering decisions
 
+## Foundational Specifications
+
+The following specifications establish the
+authoritative EPL foundation.
+
+| Specification | Responsibility |
+|---|---|
+| [Project Charter](specification/charter.md) | Project identity, objectives, scope, and boundaries. |
+| [Design Principles and Non-Goals](specification/design-principles.md) | Skill design philosophy, evidence handling, and interpretation of project non-goals. |
+
+Architectural decisions are maintained in the
+[decisions](decisions/) directory.
+
 ## Non-Goals
 
 EPL is not an agent framework, workflow orchestrator,

@@ -17,6 +17,15 @@ will be documented in this file.
 - Formal human authority and skill independence policies.
 - Evidence-driven project evolution policy.
 - ADR-0002 documenting the accepted charter decisions.
+- Design principles and non-goal interpretation
+  specification (EPL-SPEC-0002).
+- Twenty-four design principles traceable to
+  project objectives.
+- Conceptual methodology requirement categories.
+- Conceptual evidence classifications.
+- Conceptual skill completion states.
+- ADR-0003 documenting twelve accepted design
+  decisions.
 
 ### Status
 
