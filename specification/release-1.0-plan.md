@@ -235,15 +235,20 @@ remains in Git history; no context token savings have been measured.
 Ten concrete pilot scenarios now exist in
 [the evaluator manifest](../skills/secure-coding/evaluations/scenarios.yaml), with
 separate task inputs, expected outcomes, and execution procedure. All are
-NOT_EXECUTED. Partial fixture validation and limitations are recorded in
+defined; a first partial exploratory run is now recorded below. Partial fixture validation and limitations are recorded in
 [VALIDATION.md](../skills/secure-coding/evaluations/VALIDATION.md): Java/C# snippets
 compile in the recorded environment, Python binding examples pass in memory,
 and legacy API expectations have supporting reference evidence. This is not an
 evaluated skill run; provider integration and YAML parser checks remain absent.
 No host-loading, behavioral, token-saving, or qualification result is implied.
 
-Next execute selected exploratory cases in fresh isolated contexts excluding
-evaluator-only material, with remaining validation limits explicit. Compare against the
-recorded single-file baseline under equivalent conditions. Use observed results
-to decide packaging and metadata/evidence proportionality before extending the
-pattern. Foundation acceptance and the overall 0.2 milestone remain incomplete.
+The [first run report](../skills/secure-coding/evaluations/runs/pilot-001/REPORT.md)
+records two useful technical outcomes (SC-P01/P02) and two tool-blocked attempts
+(SC-P09/P10). All four are INCONCLUSIVE overall because independent loading
+evidence is missing or execution was blocked; six other cases remain NOT_EXECUTED.
+No qualification, host compatibility, or token-saving claim is established.
+
+Next establish responsive non-shell file access and observable action evidence,
+then retry blocked cases in fresh contexts without weakening their restrictions.
+Run remaining selection cases and a matched single-file baseline before deciding
+whether to extend the pattern. Foundation acceptance and milestone 0.2 remain incomplete.

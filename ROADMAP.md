@@ -13,6 +13,7 @@
 | Active Draft Skills | 99 |
 | Consolidated Historical Names | 3 |
 | Behaviorally Evaluated Skills | 0 |
+| Exploratory Pilot | secure-coding: partial; no completed qualification |
 | Qualified Skills | 0 |
 | Stable Release | Not published |
 

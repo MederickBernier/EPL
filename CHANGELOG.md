@@ -6,6 +6,9 @@ All notable changes to the Engineering Practice Library (EPL) will be documented
 
 ### Release Preparation
 
+- Executed four fresh-context secure-coding exploratory attempts and retained task snapshots, returned responses, provenance, and assessment in pilot-001.
+- Observed two useful technical outcomes and two pre-task tool blockages; independent loading traces remain unavailable, so no full scenario pass or qualification is claimed. Six cases and the baseline comparison remain unexecuted.
+
 - Partially validated secure-coding pilot fixtures with Java/C# compilation, SQLite value-binding checks, official source review, and .NET Framework 4.8 API-reference inspection; retained reproduction probe and raw evidence.
 - Clarified the mixed-language task's API-specific requirements and advanced its scenario and suite to 0.1.1. Skill runs remain NOT_EXECUTED; host loading, YAML parser validation, and provider integration remain unverified.
 
